@@ -1,0 +1,5149 @@
+[
+  {
+    "slug": "muhammad",
+    "name_bn": "মুহাম্মদ",
+    "name_en": "Muhammad",
+    "gender": "boy",
+    "meaning_bn": "অত্যন্ত প্রশংসিত",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "মুহাম্মদ",
+      "Muhammad",
+      "muhammad",
+      "অত্যন্ত",
+      "প্রশংসিত",
+      "Mohammad",
+      "মোহাম্মদ",
+      "Mohammed"
+    ]
+  },
+  {
+    "slug": "ahmad",
+    "name_bn": "আহমদ",
+    "name_en": "Ahmad",
+    "gender": "boy",
+    "meaning_bn": "অধিক প্রশংসাকারী",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আহমদ",
+      "Ahmad",
+      "ahmad",
+      "অধিক",
+      "প্রশংসাকারী"
+    ]
+  },
+  {
+    "slug": "abdullah",
+    "name_bn": "আবদুল্লাহ",
+    "name_en": "Abdullah",
+    "gender": "boy",
+    "meaning_bn": "আল্লাহর বান্দা",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আবদুল্লাহ",
+      "Abdullah",
+      "abdullah",
+      "আল্লাহর",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "abdur-rahman",
+    "name_bn": "আবদুর রহমান",
+    "name_en": "Abdur Rahman",
+    "gender": "boy",
+    "meaning_bn": "পরম দয়ালুর বান্দা",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আবদুর রহমান",
+      "Abdur Rahman",
+      "abdur rahman",
+      "পরম",
+      "দয়ালুর",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "abdur-rahim",
+    "name_bn": "আবদুর রহিম",
+    "name_en": "Abdur Rahim",
+    "gender": "boy",
+    "meaning_bn": "অতি দয়ালুর বান্দা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আবদুর রহিম",
+      "Abdur Rahim",
+      "abdur rahim",
+      "অতি",
+      "দয়ালুর",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "abdul-karim",
+    "name_bn": "আবদুল করিম",
+    "name_en": "Abdul Karim",
+    "gender": "boy",
+    "meaning_bn": "মহান দাতার বান্দা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আবদুল করিম",
+      "Abdul Karim",
+      "abdul karim",
+      "মহান",
+      "দাতার",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "abdul-aziz",
+    "name_bn": "আবদুল আজিজ",
+    "name_en": "Abdul Aziz",
+    "gender": "boy",
+    "meaning_bn": "মহাপরাক্রমশালীর বান্দা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আবদুল আজিজ",
+      "Abdul Aziz",
+      "abdul aziz",
+      "মহাপরাক্রমশালীর",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "abdul-kader",
+    "name_bn": "আবদুল কাদের",
+    "name_en": "Abdul Kader",
+    "gender": "boy",
+    "meaning_bn": "সর্বশক্তিমানের বান্দা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আবদুল কাদের",
+      "Abdul Kader",
+      "abdul kader",
+      "সর্বশক্তিমানের",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "ibrahim",
+    "name_bn": "ইব্রাহিম",
+    "name_en": "Ibrahim",
+    "gender": "boy",
+    "meaning_bn": "মহান পিতা; নবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ইব্রাহিম",
+      "Ibrahim",
+      "ibrahim",
+      "মহান",
+      "পিতা",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "ismail",
+    "name_bn": "ইসমাইল",
+    "name_en": "Ismail",
+    "gender": "boy",
+    "meaning_bn": "আল্লাহ শুনেছেন; নবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ইসমাইল",
+      "Ismail",
+      "ismail",
+      "আল্লাহ",
+      "শুনেছেন",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "ishaq",
+    "name_bn": "ইসহাক",
+    "name_en": "Ishaq",
+    "gender": "boy",
+    "meaning_bn": "হাসি; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইসহাক",
+      "Ishaq",
+      "ishaq",
+      "হাসি",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "yaqub",
+    "name_bn": "ইয়াকুব",
+    "name_en": "Yaqub",
+    "gender": "boy",
+    "meaning_bn": "অনুসরণকারী; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইয়াকুব",
+      "Yaqub",
+      "yaqub",
+      "অনুসরণকারী",
+      "নবীর",
+      "নাম",
+      "Yakub"
+    ]
+  },
+  {
+    "slug": "yusuf",
+    "name_bn": "ইউসুফ",
+    "name_en": "Yusuf",
+    "gender": "boy",
+    "meaning_bn": "আল্লাহ বৃদ্ধি করবেন; নবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ইউসুফ",
+      "Yusuf",
+      "yusuf",
+      "আল্লাহ",
+      "বৃদ্ধি",
+      "করবেন",
+      "নবীর",
+      "নাম",
+      "Yousuf"
+    ]
+  },
+  {
+    "slug": "musa",
+    "name_bn": "মূসা",
+    "name_en": "Musa",
+    "gender": "boy",
+    "meaning_bn": "পানি থেকে উদ্ধারপ্রাপ্ত (প্রচলিত অর্থ); নবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "মূসা",
+      "Musa",
+      "musa",
+      "পানি",
+      "থেকে",
+      "উদ্ধারপ্রাপ্ত",
+      "প্রচলিত",
+      "অর্থ"
+    ]
+  },
+  {
+    "slug": "isa",
+    "name_bn": "ঈসা",
+    "name_en": "Isa",
+    "gender": "boy",
+    "meaning_bn": "নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ঈসা",
+      "Isa",
+      "isa",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "nuh",
+    "name_bn": "নূহ",
+    "name_en": "Nuh",
+    "gender": "boy",
+    "meaning_bn": "সান্ত্বনা; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নূহ",
+      "Nuh",
+      "nuh",
+      "সান্ত্বনা",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "adam",
+    "name_bn": "আদম",
+    "name_en": "Adam",
+    "gender": "boy",
+    "meaning_bn": "মানুষ; প্রথম নবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আদম",
+      "Adam",
+      "adam",
+      "মানুষ",
+      "প্রথম",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "idris",
+    "name_bn": "ইদ্রিস",
+    "name_en": "Idris",
+    "gender": "boy",
+    "meaning_bn": "জ্ঞানী; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইদ্রিস",
+      "Idris",
+      "idris",
+      "জ্ঞানী",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "ayub",
+    "name_bn": "আইয়ুব",
+    "name_en": "Ayub",
+    "gender": "boy",
+    "meaning_bn": "ধৈর্যশীল; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আইয়ুব",
+      "Ayub",
+      "ayub",
+      "ধৈর্যশীল",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "zakariya",
+    "name_bn": "জাকারিয়া",
+    "name_en": "Zakariya",
+    "gender": "boy",
+    "meaning_bn": "আল্লাহ স্মরণ করেছেন; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জাকারিয়া",
+      "Zakariya",
+      "zakariya",
+      "আল্লাহ",
+      "স্মরণ",
+      "করেছেন",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "yahya",
+    "name_bn": "ইয়াহইয়া",
+    "name_en": "Yahya",
+    "gender": "boy",
+    "meaning_bn": "জীবন্ত; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইয়াহইয়া",
+      "Yahya",
+      "yahya",
+      "জীবন্ত",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "ilyas",
+    "name_bn": "ইলিয়াস",
+    "name_en": "Ilyas",
+    "gender": "boy",
+    "meaning_bn": "নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইলিয়াস",
+      "Ilyas",
+      "ilyas",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "daud",
+    "name_bn": "দাউদ",
+    "name_en": "Daud",
+    "gender": "boy",
+    "meaning_bn": "প্রিয়; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "দাউদ",
+      "Daud",
+      "daud",
+      "প্রিয়",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "sulaiman",
+    "name_bn": "সুলাইমান",
+    "name_en": "Sulaiman",
+    "gender": "boy",
+    "meaning_bn": "শান্তিপ্রিয়; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সুলাইমান",
+      "Sulaiman",
+      "sulaiman",
+      "শান্তিপ্রিয়",
+      "নবীর",
+      "নাম",
+      "Solaiman",
+      "সোলাইমান"
+    ]
+  },
+  {
+    "slug": "yunus",
+    "name_bn": "ইউনুস",
+    "name_en": "Yunus",
+    "gender": "boy",
+    "meaning_bn": "নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইউনুস",
+      "Yunus",
+      "yunus",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "harun",
+    "name_bn": "হারুন",
+    "name_en": "Harun",
+    "gender": "boy",
+    "meaning_bn": "উচ্চ; নবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হারুন",
+      "Harun",
+      "harun",
+      "উচ্চ",
+      "নবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "umar",
+    "name_bn": "উমর",
+    "name_en": "Umar",
+    "gender": "boy",
+    "meaning_bn": "জীবন; সাহাবী ও দ্বিতীয় খলিফার নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "উমর",
+      "Umar",
+      "umar",
+      "জীবন",
+      "সাহাবী",
+      "দ্বিতীয়",
+      "খলিফার",
+      "নাম",
+      "Omar",
+      "ওমর"
+    ]
+  },
+  {
+    "slug": "usman",
+    "name_bn": "উসমান",
+    "name_en": "Usman",
+    "gender": "boy",
+    "meaning_bn": "সাহাবী ও তৃতীয় খলিফার নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "উসমান",
+      "Usman",
+      "usman",
+      "সাহাবী",
+      "তৃতীয়",
+      "খলিফার",
+      "নাম",
+      "Osman",
+      "ওসমান"
+    ]
+  },
+  {
+    "slug": "ali",
+    "name_bn": "আলী",
+    "name_en": "Ali",
+    "gender": "boy",
+    "meaning_bn": "উচ্চ মর্যাদাবান; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আলী",
+      "Ali",
+      "ali",
+      "উচ্চ",
+      "মর্যাদাবান",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "hasan",
+    "name_bn": "হাসান",
+    "name_en": "Hasan",
+    "gender": "boy",
+    "meaning_bn": "সুন্দর, উত্তম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "হাসান",
+      "Hasan",
+      "hasan",
+      "সুন্দর",
+      "উত্তম"
+    ]
+  },
+  {
+    "slug": "husain",
+    "name_bn": "হুসাইন",
+    "name_en": "Husain",
+    "gender": "boy",
+    "meaning_bn": "সুন্দর",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "হুসাইন",
+      "Husain",
+      "husain",
+      "সুন্দর",
+      "Hossain",
+      "হোসেন",
+      "Hussain",
+      "হোসাইন"
+    ]
+  },
+  {
+    "slug": "hamza",
+    "name_bn": "হামজা",
+    "name_en": "Hamza",
+    "gender": "boy",
+    "meaning_bn": "সিংহ, দৃঢ়; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "হামজা",
+      "Hamza",
+      "hamza",
+      "সিংহ",
+      "দৃঢ়",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "abbas",
+    "name_bn": "আব্বাস",
+    "name_en": "Abbas",
+    "gender": "boy",
+    "meaning_bn": "সিংহ; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আব্বাস",
+      "Abbas",
+      "abbas",
+      "সিংহ",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "bilal",
+    "name_bn": "বিলাল",
+    "name_en": "Bilal",
+    "gender": "boy",
+    "meaning_bn": "আর্দ্রতা; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "বিলাল",
+      "Bilal",
+      "bilal",
+      "আর্দ্রতা",
+      "সাহাবীর",
+      "নাম",
+      "Belal",
+      "বেলাল"
+    ]
+  },
+  {
+    "slug": "salman",
+    "name_bn": "সালমান",
+    "name_en": "Salman",
+    "gender": "boy",
+    "meaning_bn": "নিরাপদ; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সালমান",
+      "Salman",
+      "salman",
+      "নিরাপদ",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "khalid",
+    "name_bn": "খালিদ",
+    "name_en": "Khalid",
+    "gender": "boy",
+    "meaning_bn": "চিরস্থায়ী; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "খালিদ",
+      "Khalid",
+      "khalid",
+      "চিরস্থায়ী",
+      "সাহাবীর",
+      "নাম",
+      "Khaled",
+      "খালেদ"
+    ]
+  },
+  {
+    "slug": "tariq",
+    "name_bn": "তারিক",
+    "name_en": "Tariq",
+    "gender": "boy",
+    "meaning_bn": "ভোরের তারা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তারিক",
+      "Tariq",
+      "tariq",
+      "ভোরের",
+      "তারা",
+      "Tarek",
+      "তারেক"
+    ]
+  },
+  {
+    "slug": "saad",
+    "name_bn": "সাদ",
+    "name_en": "Saad",
+    "gender": "boy",
+    "meaning_bn": "সৌভাগ্য; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাদ",
+      "Saad",
+      "saad",
+      "সৌভাগ্য",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "talha",
+    "name_bn": "তালহা",
+    "name_en": "Talha",
+    "gender": "boy",
+    "meaning_bn": "বাবলা গাছ; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তালহা",
+      "Talha",
+      "talha",
+      "বাবলা",
+      "গাছ",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "zubair",
+    "name_bn": "জুবায়ের",
+    "name_en": "Zubair",
+    "gender": "boy",
+    "meaning_bn": "শক্তিশালী; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জুবায়ের",
+      "Zubair",
+      "zubair",
+      "শক্তিশালী",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "anas",
+    "name_bn": "আনাস",
+    "name_en": "Anas",
+    "gender": "boy",
+    "meaning_bn": "স্নেহ, বন্ধুত্ব; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আনাস",
+      "Anas",
+      "anas",
+      "স্নেহ",
+      "বন্ধুত্ব",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "ammar",
+    "name_bn": "আম্মার",
+    "name_en": "Ammar",
+    "gender": "boy",
+    "meaning_bn": "দীর্ঘায়ু; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আম্মার",
+      "Ammar",
+      "ammar",
+      "দীর্ঘায়ু",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "yasir",
+    "name_bn": "ইয়াসির",
+    "name_en": "Yasir",
+    "gender": "boy",
+    "meaning_bn": "সহজ; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইয়াসির",
+      "Yasir",
+      "yasir",
+      "সহজ",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "zayd",
+    "name_bn": "জায়েদ",
+    "name_en": "Zayd",
+    "gender": "boy",
+    "meaning_bn": "বৃদ্ধি, প্রাচুর্য; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জায়েদ",
+      "Zayd",
+      "zayd",
+      "বৃদ্ধি",
+      "প্রাচুর্য",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "raihan",
+    "name_bn": "রাইহান",
+    "name_en": "Raihan",
+    "gender": "boy",
+    "meaning_bn": "সুগন্ধি উদ্ভিদ",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "রাইহান",
+      "Raihan",
+      "raihan",
+      "সুগন্ধি",
+      "উদ্ভিদ"
+    ]
+  },
+  {
+    "slug": "arif",
+    "name_bn": "আরিফ",
+    "name_en": "Arif",
+    "gender": "boy",
+    "meaning_bn": "জ্ঞানী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আরিফ",
+      "Arif",
+      "arif",
+      "জ্ঞানী"
+    ]
+  },
+  {
+    "slug": "aziz",
+    "name_bn": "আজিজ",
+    "name_en": "Aziz",
+    "gender": "boy",
+    "meaning_bn": "মহাপরাক্রমশালী, প্রিয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আজিজ",
+      "Aziz",
+      "aziz",
+      "মহাপরাক্রমশালী",
+      "প্রিয়"
+    ]
+  },
+  {
+    "slug": "bashir",
+    "name_bn": "বশির",
+    "name_en": "Bashir",
+    "gender": "boy",
+    "meaning_bn": "সুসংবাদদাতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বশির",
+      "Bashir",
+      "bashir",
+      "সুসংবাদদাতা"
+    ]
+  },
+  {
+    "slug": "rafiq",
+    "name_bn": "রফিক",
+    "name_en": "Rafiq",
+    "gender": "boy",
+    "meaning_bn": "বন্ধু, দয়ালু",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রফিক",
+      "Rafiq",
+      "rafiq",
+      "বন্ধু",
+      "দয়ালু"
+    ]
+  },
+  {
+    "slug": "karim",
+    "name_bn": "করিম",
+    "name_en": "Karim",
+    "gender": "boy",
+    "meaning_bn": "দাতা, উদার",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "করিম",
+      "Karim",
+      "karim",
+      "দাতা",
+      "উদার"
+    ]
+  },
+  {
+    "slug": "jamal",
+    "name_bn": "জামাল",
+    "name_en": "Jamal",
+    "gender": "boy",
+    "meaning_bn": "সৌন্দর্য",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জামাল",
+      "Jamal",
+      "jamal",
+      "সৌন্দর্য"
+    ]
+  },
+  {
+    "slug": "nuruddin",
+    "name_bn": "নূরউদ্দিন",
+    "name_en": "Nuruddin",
+    "gender": "boy",
+    "meaning_bn": "দ্বীনের আলো",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নূরউদ্দিন",
+      "Nuruddin",
+      "nuruddin",
+      "দ্বীনের",
+      "আলো"
+    ]
+  },
+  {
+    "slug": "shamsuddin",
+    "name_bn": "শামসুদ্দিন",
+    "name_en": "Shamsuddin",
+    "gender": "boy",
+    "meaning_bn": "দ্বীনের সূর্য",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শামসুদ্দিন",
+      "Shamsuddin",
+      "shamsuddin",
+      "দ্বীনের",
+      "সূর্য"
+    ]
+  },
+  {
+    "slug": "mohiuddin",
+    "name_bn": "মহিউদ্দিন",
+    "name_en": "Mohiuddin",
+    "gender": "boy",
+    "meaning_bn": "দ্বীনের পুনরুজ্জীবনকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মহিউদ্দিন",
+      "Mohiuddin",
+      "mohiuddin",
+      "দ্বীনের",
+      "পুনরুজ্জীবনকারী"
+    ]
+  },
+  {
+    "slug": "saifuddin",
+    "name_bn": "সাইফউদ্দিন",
+    "name_en": "Saifuddin",
+    "gender": "boy",
+    "meaning_bn": "দ্বীনের তরবারি",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাইফউদ্দিন",
+      "Saifuddin",
+      "saifuddin",
+      "দ্বীনের",
+      "তরবারি"
+    ]
+  },
+  {
+    "slug": "shahid",
+    "name_bn": "শহিদ",
+    "name_en": "Shahid",
+    "gender": "boy",
+    "meaning_bn": "সাক্ষী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শহিদ",
+      "Shahid",
+      "shahid",
+      "সাক্ষী"
+    ]
+  },
+  {
+    "slug": "shahin",
+    "name_bn": "শাহিন",
+    "name_en": "Shahin",
+    "gender": "boy",
+    "meaning_bn": "বাজপাখি",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "শাহিন",
+      "Shahin",
+      "shahin",
+      "বাজপাখি"
+    ]
+  },
+  {
+    "slug": "sharif",
+    "name_bn": "শরিফ",
+    "name_en": "Sharif",
+    "gender": "boy",
+    "meaning_bn": "সম্মানিত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শরিফ",
+      "Sharif",
+      "sharif",
+      "সম্মানিত"
+    ]
+  },
+  {
+    "slug": "shafiq",
+    "name_bn": "শফিক",
+    "name_en": "Shafiq",
+    "gender": "boy",
+    "meaning_bn": "দয়ালু, স্নেহশীল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শফিক",
+      "Shafiq",
+      "shafiq",
+      "দয়ালু",
+      "স্নেহশীল"
+    ]
+  },
+  {
+    "slug": "anwar",
+    "name_bn": "আনোয়ার",
+    "name_en": "Anwar",
+    "gender": "boy",
+    "meaning_bn": "আলোকিত, উজ্জ্বল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আনোয়ার",
+      "Anwar",
+      "anwar",
+      "আলোকিত",
+      "উজ্জ্বল"
+    ]
+  },
+  {
+    "slug": "arman",
+    "name_bn": "আরমান",
+    "name_en": "Arman",
+    "gender": "boy",
+    "meaning_bn": "আকাঙ্ক্ষা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আরমান",
+      "Arman",
+      "arman",
+      "আকাঙ্ক্ষা"
+    ]
+  },
+  {
+    "slug": "ashraf",
+    "name_bn": "আশরাফ",
+    "name_en": "Ashraf",
+    "gender": "boy",
+    "meaning_bn": "সবচেয়ে সম্মানিত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আশরাফ",
+      "Ashraf",
+      "ashraf",
+      "সবচেয়ে",
+      "সম্মানিত"
+    ]
+  },
+  {
+    "slug": "azad",
+    "name_bn": "আজাদ",
+    "name_en": "Azad",
+    "gender": "boy",
+    "meaning_bn": "স্বাধীন",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আজাদ",
+      "Azad",
+      "azad",
+      "স্বাধীন"
+    ]
+  },
+  {
+    "slug": "bakhtiar",
+    "name_bn": "বখতিয়ার",
+    "name_en": "Bakhtiar",
+    "gender": "boy",
+    "meaning_bn": "সৌভাগ্যবান",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "বখতিয়ার",
+      "Bakhtiar",
+      "bakhtiar",
+      "সৌভাগ্যবান"
+    ]
+  },
+  {
+    "slug": "delowar",
+    "name_bn": "দেলোয়ার",
+    "name_en": "Delowar",
+    "gender": "boy",
+    "meaning_bn": "সাহসী",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "দেলোয়ার",
+      "Delowar",
+      "delowar",
+      "সাহসী"
+    ]
+  },
+  {
+    "slug": "emran",
+    "name_bn": "এমরান",
+    "name_en": "Emran",
+    "gender": "boy",
+    "meaning_bn": "সমৃদ্ধি",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "এমরান",
+      "Emran",
+      "emran",
+      "সমৃদ্ধি"
+    ]
+  },
+  {
+    "slug": "farhan",
+    "name_bn": "ফারহান",
+    "name_en": "Farhan",
+    "gender": "boy",
+    "meaning_bn": "আনন্দিত",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ফারহান",
+      "Farhan",
+      "farhan",
+      "আনন্দিত"
+    ]
+  },
+  {
+    "slug": "farid",
+    "name_bn": "ফরিদ",
+    "name_en": "Farid",
+    "gender": "boy",
+    "meaning_bn": "অনন্য",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফরিদ",
+      "Farid",
+      "farid",
+      "অনন্য"
+    ]
+  },
+  {
+    "slug": "faruk",
+    "name_bn": "ফারুক",
+    "name_en": "Faruk",
+    "gender": "boy",
+    "meaning_bn": "সত্য-মিথ্যার পার্থক্যকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফারুক",
+      "Faruk",
+      "faruk",
+      "সত্য-মিথ্যার",
+      "পার্থক্যকারী"
+    ]
+  },
+  {
+    "slug": "faysal",
+    "name_bn": "ফয়সাল",
+    "name_en": "Faysal",
+    "gender": "boy",
+    "meaning_bn": "বিচারক, সিদ্ধান্তকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফয়সাল",
+      "Faysal",
+      "faysal",
+      "বিচারক",
+      "সিদ্ধান্তকারী"
+    ]
+  },
+  {
+    "slug": "habib",
+    "name_bn": "হাবিব",
+    "name_en": "Habib",
+    "gender": "boy",
+    "meaning_bn": "প্রিয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাবিব",
+      "Habib",
+      "habib",
+      "প্রিয়"
+    ]
+  },
+  {
+    "slug": "hafiz",
+    "name_bn": "হাফিজ",
+    "name_en": "Hafiz",
+    "gender": "boy",
+    "meaning_bn": "রক্ষাকারী; কুরআন মুখস্থকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাফিজ",
+      "Hafiz",
+      "hafiz",
+      "রক্ষাকারী",
+      "কুরআন",
+      "মুখস্থকারী"
+    ]
+  },
+  {
+    "slug": "hakim",
+    "name_bn": "হাকিম",
+    "name_en": "Hakim",
+    "gender": "boy",
+    "meaning_bn": "প্রজ্ঞাময়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাকিম",
+      "Hakim",
+      "hakim",
+      "প্রজ্ঞাময়"
+    ]
+  },
+  {
+    "slug": "halim",
+    "name_bn": "হালিম",
+    "name_en": "Halim",
+    "gender": "boy",
+    "meaning_bn": "সহনশীল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হালিম",
+      "Halim",
+      "halim",
+      "সহনশীল"
+    ]
+  },
+  {
+    "slug": "hamid",
+    "name_bn": "হামিদ",
+    "name_en": "Hamid",
+    "gender": "boy",
+    "meaning_bn": "প্রশংসিত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হামিদ",
+      "Hamid",
+      "hamid",
+      "প্রশংসিত"
+    ]
+  },
+  {
+    "slug": "hanif",
+    "name_bn": "হানিফ",
+    "name_en": "Hanif",
+    "gender": "boy",
+    "meaning_bn": "একনিষ্ঠ, সত্যপন্থী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হানিফ",
+      "Hanif",
+      "hanif",
+      "একনিষ্ঠ",
+      "সত্যপন্থী"
+    ]
+  },
+  {
+    "slug": "humayun",
+    "name_bn": "হুমায়ুন",
+    "name_en": "Humayun",
+    "gender": "boy",
+    "meaning_bn": "সৌভাগ্যবান",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "হুমায়ুন",
+      "Humayun",
+      "humayun",
+      "সৌভাগ্যবান"
+    ]
+  },
+  {
+    "slug": "iftekhar",
+    "name_bn": "ইফতেখার",
+    "name_en": "Iftekhar",
+    "gender": "boy",
+    "meaning_bn": "গৌরব",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইফতেখার",
+      "Iftekhar",
+      "iftekhar",
+      "গৌরব"
+    ]
+  },
+  {
+    "slug": "imran",
+    "name_bn": "ইমরান",
+    "name_en": "Imran",
+    "gender": "boy",
+    "meaning_bn": "সমৃদ্ধি; কুরআনে উল্লেখিত পরিবারের নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ইমরান",
+      "Imran",
+      "imran",
+      "সমৃদ্ধি",
+      "কুরআনে",
+      "উল্লেখিত",
+      "পরিবারের",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "imtiaz",
+    "name_bn": "ইমতিয়াজ",
+    "name_en": "Imtiaz",
+    "gender": "boy",
+    "meaning_bn": "স্বাতন্ত্র্য",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইমতিয়াজ",
+      "Imtiaz",
+      "imtiaz",
+      "স্বাতন্ত্র্য"
+    ]
+  },
+  {
+    "slug": "irfan",
+    "name_bn": "ইরফান",
+    "name_en": "Irfan",
+    "gender": "boy",
+    "meaning_bn": "জ্ঞান, উপলব্ধি",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইরফান",
+      "Irfan",
+      "irfan",
+      "জ্ঞান",
+      "উপলব্ধি"
+    ]
+  },
+  {
+    "slug": "nurul-islam",
+    "name_bn": "নুরুল ইসলাম",
+    "name_en": "Nurul Islam",
+    "gender": "boy",
+    "meaning_bn": "ইসলামের আলো",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নুরুল ইসলাম",
+      "Nurul Islam",
+      "nurul islam",
+      "ইসলামের",
+      "আলো"
+    ]
+  },
+  {
+    "slug": "jafar",
+    "name_bn": "জাফর",
+    "name_en": "Jafar",
+    "gender": "boy",
+    "meaning_bn": "স্রোত; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জাফর",
+      "Jafar",
+      "jafar",
+      "স্রোত",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "jahangir",
+    "name_bn": "জাহাঙ্গীর",
+    "name_en": "Jahangir",
+    "gender": "boy",
+    "meaning_bn": "বিশ্বজয়ী",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "জাহাঙ্গীর",
+      "Jahangir",
+      "jahangir",
+      "বিশ্বজয়ী"
+    ]
+  },
+  {
+    "slug": "jahid",
+    "name_bn": "জাহিদ",
+    "name_en": "Jahid",
+    "gender": "boy",
+    "meaning_bn": "সাধনাকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জাহিদ",
+      "Jahid",
+      "jahid",
+      "সাধনাকারী"
+    ]
+  },
+  {
+    "slug": "jakir",
+    "name_bn": "জাকির",
+    "name_en": "Jakir",
+    "gender": "boy",
+    "meaning_bn": "স্মরণকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জাকির",
+      "Jakir",
+      "jakir",
+      "স্মরণকারী"
+    ]
+  },
+  {
+    "slug": "jamil",
+    "name_bn": "জামিল",
+    "name_en": "Jamil",
+    "gender": "boy",
+    "meaning_bn": "সুন্দর",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জামিল",
+      "Jamil",
+      "jamil",
+      "সুন্দর"
+    ]
+  },
+  {
+    "slug": "kamran",
+    "name_bn": "কামরান",
+    "name_en": "Kamran",
+    "gender": "boy",
+    "meaning_bn": "সফল",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "কামরান",
+      "Kamran",
+      "kamran",
+      "সফল"
+    ]
+  },
+  {
+    "slug": "khalil",
+    "name_bn": "খলিল",
+    "name_en": "Khalil",
+    "gender": "boy",
+    "meaning_bn": "বন্ধু",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "খলিল",
+      "Khalil",
+      "khalil",
+      "বন্ধু"
+    ]
+  },
+  {
+    "slug": "khorshed",
+    "name_bn": "খোরশেদ",
+    "name_en": "Khorshed",
+    "gender": "boy",
+    "meaning_bn": "সূর্য",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "খোরশেদ",
+      "Khorshed",
+      "khorshed",
+      "সূর্য"
+    ]
+  },
+  {
+    "slug": "lokman",
+    "name_bn": "লোকমান",
+    "name_en": "Lokman",
+    "gender": "boy",
+    "meaning_bn": "কুরআনে উল্লেখিত জ্ঞানী ব্যক্তির নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লোকমান",
+      "Lokman",
+      "lokman",
+      "কুরআনে",
+      "উল্লেখিত",
+      "জ্ঞানী",
+      "ব্যক্তির",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "mahbub",
+    "name_bn": "মাহবুব",
+    "name_en": "Mahbub",
+    "gender": "boy",
+    "meaning_bn": "প্রিয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাহবুব",
+      "Mahbub",
+      "mahbub",
+      "প্রিয়"
+    ]
+  },
+  {
+    "slug": "mahmud",
+    "name_bn": "মাহমুদ",
+    "name_en": "Mahmud",
+    "gender": "boy",
+    "meaning_bn": "প্রশংসিত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাহমুদ",
+      "Mahmud",
+      "mahmud",
+      "প্রশংসিত"
+    ]
+  },
+  {
+    "slug": "mamun",
+    "name_bn": "মামুন",
+    "name_en": "Mamun",
+    "gender": "boy",
+    "meaning_bn": "বিশ্বস্ত, নিরাপদ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মামুন",
+      "Mamun",
+      "mamun",
+      "বিশ্বস্ত",
+      "নিরাপদ"
+    ]
+  },
+  {
+    "slug": "masud",
+    "name_bn": "মাসুদ",
+    "name_en": "Masud",
+    "gender": "boy",
+    "meaning_bn": "সৌভাগ্যবান",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাসুদ",
+      "Masud",
+      "masud",
+      "সৌভাগ্যবান"
+    ]
+  },
+  {
+    "slug": "mehedi",
+    "name_bn": "মেহেদী",
+    "name_en": "Mehedi",
+    "gender": "boy",
+    "meaning_bn": "পথপ্রদর্শিত",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "মেহেদী",
+      "Mehedi",
+      "mehedi",
+      "পথপ্রদর্শিত",
+      "Mahdi",
+      "মাহদি",
+      "Mehdi"
+    ]
+  },
+  {
+    "slug": "miraj",
+    "name_bn": "মিরাজ",
+    "name_en": "Miraj",
+    "gender": "boy",
+    "meaning_bn": "ঊর্ধ্বারোহণ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মিরাজ",
+      "Miraj",
+      "miraj",
+      "ঊর্ধ্বারোহণ"
+    ]
+  },
+  {
+    "slug": "mizanur-rahman",
+    "name_bn": "মিজানুর রহমান",
+    "name_en": "Mizanur Rahman",
+    "gender": "boy",
+    "meaning_bn": "মিজান ও রহমান যৌগিক নাম; মিজান অর্থ ভারসাম্য",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মিজানুর রহমান",
+      "Mizanur Rahman",
+      "mizanur rahman",
+      "মিজান",
+      "রহমান",
+      "যৌগিক",
+      "নাম",
+      "অর্থ"
+    ]
+  },
+  {
+    "slug": "mohsin",
+    "name_bn": "মহসিন",
+    "name_en": "Mohsin",
+    "gender": "boy",
+    "meaning_bn": "উপকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মহসিন",
+      "Mohsin",
+      "mohsin",
+      "উপকারী"
+    ]
+  },
+  {
+    "slug": "monir",
+    "name_bn": "মনির",
+    "name_en": "Monir",
+    "gender": "boy",
+    "meaning_bn": "উজ্জ্বল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মনির",
+      "Monir",
+      "monir",
+      "উজ্জ্বল"
+    ]
+  },
+  {
+    "slug": "mostafa",
+    "name_bn": "মোস্তফা",
+    "name_en": "Mostafa",
+    "gender": "boy",
+    "meaning_bn": "মনোনীত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মোস্তফা",
+      "Mostafa",
+      "mostafa",
+      "মনোনীত"
+    ]
+  },
+  {
+    "slug": "mujibur-rahman",
+    "name_bn": "মুজিবুর রহমান",
+    "name_en": "Mujibur Rahman",
+    "gender": "boy",
+    "meaning_bn": "পরম দয়ালুর উত্তরদাতা (যৌগিক নাম)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মুজিবুর রহমান",
+      "Mujibur Rahman",
+      "mujibur rahman",
+      "পরম",
+      "দয়ালুর",
+      "উত্তরদাতা",
+      "যৌগিক",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "muntasir",
+    "name_bn": "মুনতাসির",
+    "name_en": "Muntasir",
+    "gender": "boy",
+    "meaning_bn": "বিজয়ী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মুনতাসির",
+      "Muntasir",
+      "muntasir",
+      "বিজয়ী"
+    ]
+  },
+  {
+    "slug": "murshed",
+    "name_bn": "মুরশেদ",
+    "name_en": "Murshed",
+    "gender": "boy",
+    "meaning_bn": "পথপ্রদর্শক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মুরশেদ",
+      "Murshed",
+      "murshed",
+      "পথপ্রদর্শক"
+    ]
+  },
+  {
+    "slug": "mushfiq",
+    "name_bn": "মুশফিক",
+    "name_en": "Mushfiq",
+    "gender": "boy",
+    "meaning_bn": "দয়ালু, স্নেহশীল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মুশফিক",
+      "Mushfiq",
+      "mushfiq",
+      "দয়ালু",
+      "স্নেহশীল"
+    ]
+  },
+  {
+    "slug": "nabil",
+    "name_bn": "নাবিল",
+    "name_en": "Nabil",
+    "gender": "boy",
+    "meaning_bn": "মহৎ, সম্ভ্রান্ত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নাবিল",
+      "Nabil",
+      "nabil",
+      "মহৎ",
+      "সম্ভ্রান্ত"
+    ]
+  },
+  {
+    "slug": "naeem",
+    "name_bn": "নাঈম",
+    "name_en": "Naeem",
+    "gender": "boy",
+    "meaning_bn": "সুখ, অনুগ্রহ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নাঈম",
+      "Naeem",
+      "naeem",
+      "সুখ",
+      "অনুগ্রহ"
+    ]
+  },
+  {
+    "slug": "nazmul-huda",
+    "name_bn": "নাজমুল হুদা",
+    "name_en": "Nazmul Huda",
+    "gender": "boy",
+    "meaning_bn": "পথনির্দেশের তারা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নাজমুল হুদা",
+      "Nazmul Huda",
+      "nazmul huda",
+      "পথনির্দেশের",
+      "তারা"
+    ]
+  },
+  {
+    "slug": "nasir",
+    "name_bn": "নাসির",
+    "name_en": "Nasir",
+    "gender": "boy",
+    "meaning_bn": "সাহায্যকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নাসির",
+      "Nasir",
+      "nasir",
+      "সাহায্যকারী"
+    ]
+  },
+  {
+    "slug": "nazrul",
+    "name_bn": "নজরুল",
+    "name_en": "Nazrul",
+    "gender": "boy",
+    "meaning_bn": "মানত সম্পর্কিত; প্রচলিত নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নজরুল",
+      "Nazrul",
+      "nazrul",
+      "মানত",
+      "সম্পর্কিত",
+      "প্রচলিত",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "nizamuddin",
+    "name_bn": "নিজামউদ্দিন",
+    "name_en": "Nizamuddin",
+    "gender": "boy",
+    "meaning_bn": "দ্বীনের ব্যবস্থা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নিজামউদ্দিন",
+      "Nizamuddin",
+      "nizamuddin",
+      "দ্বীনের",
+      "ব্যবস্থা"
+    ]
+  },
+  {
+    "slug": "nurul-haque",
+    "name_bn": "নুরুল হক",
+    "name_en": "Nurul Haque",
+    "gender": "boy",
+    "meaning_bn": "সত্যের আলো",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নুরুল হক",
+      "Nurul Haque",
+      "nurul haque",
+      "সত্যের",
+      "আলো"
+    ]
+  },
+  {
+    "slug": "obaidullah",
+    "name_bn": "ওবায়দুল্লাহ",
+    "name_en": "Obaidullah",
+    "gender": "boy",
+    "meaning_bn": "আল্লাহর বান্দা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ওবায়দুল্লাহ",
+      "Obaidullah",
+      "obaidullah",
+      "আল্লাহর",
+      "বান্দা"
+    ]
+  },
+  {
+    "slug": "rakib",
+    "name_bn": "রাকিব",
+    "name_en": "Rakib",
+    "gender": "boy",
+    "meaning_bn": "পর্যবেক্ষক, রক্ষক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রাকিব",
+      "Rakib",
+      "rakib",
+      "পর্যবেক্ষক",
+      "রক্ষক"
+    ]
+  },
+  {
+    "slug": "rasel",
+    "name_bn": "রাসেল",
+    "name_en": "Rasel",
+    "gender": "boy",
+    "meaning_bn": "রাসূল শব্দ থেকে প্রচলিত রূপ; বার্তাবাহক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রাসেল",
+      "Rasel",
+      "rasel",
+      "রাসূল",
+      "শব্দ",
+      "থেকে",
+      "প্রচলিত",
+      "রূপ",
+      "Russell"
+    ]
+  },
+  {
+    "slug": "rashid",
+    "name_bn": "রশিদ",
+    "name_en": "Rashid",
+    "gender": "boy",
+    "meaning_bn": "সঠিক পথে চলা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রশিদ",
+      "Rashid",
+      "rashid",
+      "সঠিক",
+      "পথে",
+      "চলা"
+    ]
+  },
+  {
+    "slug": "rauf",
+    "name_bn": "রউফ",
+    "name_en": "Rauf",
+    "gender": "boy",
+    "meaning_bn": "অতি দয়ালু",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রউফ",
+      "Rauf",
+      "rauf",
+      "অতি",
+      "দয়ালু"
+    ]
+  },
+  {
+    "slug": "rezaul-karim",
+    "name_bn": "রেজাউল করিম",
+    "name_en": "Rezaul Karim",
+    "gender": "boy",
+    "meaning_bn": "মহান দাতার সন্তুষ্টি",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রেজাউল করিম",
+      "Rezaul Karim",
+      "rezaul karim",
+      "মহান",
+      "দাতার",
+      "সন্তুষ্টি"
+    ]
+  },
+  {
+    "slug": "sabbir",
+    "name_bn": "সাব্বির",
+    "name_en": "Sabbir",
+    "gender": "boy",
+    "meaning_bn": "অতি ধৈর্যশীল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাব্বির",
+      "Sabbir",
+      "sabbir",
+      "অতি",
+      "ধৈর্যশীল"
+    ]
+  },
+  {
+    "slug": "sadiq",
+    "name_bn": "সাদিক",
+    "name_en": "Sadiq",
+    "gender": "boy",
+    "meaning_bn": "সত্যবাদী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাদিক",
+      "Sadiq",
+      "sadiq",
+      "সত্যবাদী"
+    ]
+  },
+  {
+    "slug": "sajid",
+    "name_bn": "সাজিদ",
+    "name_en": "Sajid",
+    "gender": "boy",
+    "meaning_bn": "সিজদাকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাজিদ",
+      "Sajid",
+      "sajid",
+      "সিজদাকারী"
+    ]
+  },
+  {
+    "slug": "shakib",
+    "name_bn": "শাকিব",
+    "name_en": "Shakib",
+    "gender": "boy",
+    "meaning_bn": "উজ্জ্বল তারা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শাকিব",
+      "Shakib",
+      "shakib",
+      "উজ্জ্বল",
+      "তারা",
+      "Sakib",
+      "সাকিব"
+    ]
+  },
+  {
+    "slug": "selim",
+    "name_bn": "সেলিম",
+    "name_en": "Selim",
+    "gender": "boy",
+    "meaning_bn": "নিরাপদ, সুস্থ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সেলিম",
+      "Selim",
+      "selim",
+      "নিরাপদ",
+      "সুস্থ"
+    ]
+  },
+  {
+    "slug": "samir",
+    "name_bn": "সামির",
+    "name_en": "Samir",
+    "gender": "boy",
+    "meaning_bn": "সঙ্গী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সামির",
+      "Samir",
+      "samir",
+      "সঙ্গী"
+    ]
+  },
+  {
+    "slug": "sarwar",
+    "name_bn": "সারোয়ার",
+    "name_en": "Sarwar",
+    "gender": "boy",
+    "meaning_bn": "নেতা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "সারোয়ার",
+      "Sarwar",
+      "sarwar",
+      "নেতা"
+    ]
+  },
+  {
+    "slug": "sazzad",
+    "name_bn": "সাজ্জাদ",
+    "name_en": "Sazzad",
+    "gender": "boy",
+    "meaning_bn": "অধিক সিজদাকারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাজ্জাদ",
+      "Sazzad",
+      "sazzad",
+      "অধিক",
+      "সিজদাকারী"
+    ]
+  },
+  {
+    "slug": "shahadat",
+    "name_bn": "শাহাদাত",
+    "name_en": "Shahadat",
+    "gender": "boy",
+    "meaning_bn": "সাক্ষ্য",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শাহাদাত",
+      "Shahadat",
+      "shahadat",
+      "সাক্ষ্য"
+    ]
+  },
+  {
+    "slug": "shahriar",
+    "name_bn": "শাহরিয়ার",
+    "name_en": "Shahriar",
+    "gender": "boy",
+    "meaning_bn": "রাজা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "শাহরিয়ার",
+      "Shahriar",
+      "shahriar",
+      "রাজা"
+    ]
+  },
+  {
+    "slug": "shamim",
+    "name_bn": "শামীম",
+    "name_en": "Shamim",
+    "gender": "boy",
+    "meaning_bn": "সুগন্ধি, মৃদু বাতাস",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শামীম",
+      "Shamim",
+      "shamim",
+      "সুগন্ধি",
+      "মৃদু",
+      "বাতাস"
+    ]
+  },
+  {
+    "slug": "shawkat",
+    "name_bn": "শওকত",
+    "name_en": "Shawkat",
+    "gender": "boy",
+    "meaning_bn": "শক্তি, মহিমা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শওকত",
+      "Shawkat",
+      "shawkat",
+      "শক্তি",
+      "মহিমা"
+    ]
+  },
+  {
+    "slug": "shihab",
+    "name_bn": "শিহাব",
+    "name_en": "Shihab",
+    "gender": "boy",
+    "meaning_bn": "উল্কা, তারা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "শিহাব",
+      "Shihab",
+      "shihab",
+      "উল্কা",
+      "তারা"
+    ]
+  },
+  {
+    "slug": "siam",
+    "name_bn": "সিয়াম",
+    "name_en": "Siam",
+    "gender": "boy",
+    "meaning_bn": "রোজা, উপবাস",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সিয়াম",
+      "Siam",
+      "siam",
+      "রোজা",
+      "উপবাস"
+    ]
+  },
+  {
+    "slug": "siddik",
+    "name_bn": "সিদ্দিক",
+    "name_en": "Siddik",
+    "gender": "boy",
+    "meaning_bn": "সত্যবাদী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সিদ্দিক",
+      "Siddik",
+      "siddik",
+      "সত্যবাদী"
+    ]
+  },
+  {
+    "slug": "sirajul-islam",
+    "name_bn": "সিরাজুল ইসলাম",
+    "name_en": "Sirajul Islam",
+    "gender": "boy",
+    "meaning_bn": "ইসলামের প্রদীপ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সিরাজুল ইসলাম",
+      "Sirajul Islam",
+      "sirajul islam",
+      "ইসলামের",
+      "প্রদীপ"
+    ]
+  },
+  {
+    "slug": "sohel",
+    "name_bn": "সোহেল",
+    "name_en": "Sohel",
+    "gender": "boy",
+    "meaning_bn": "তারা (ক্যানোপাস)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সোহেল",
+      "Sohel",
+      "sohel",
+      "তারা",
+      "ক্যানোপাস"
+    ]
+  },
+  {
+    "slug": "sultan",
+    "name_bn": "সুলতান",
+    "name_en": "Sultan",
+    "gender": "boy",
+    "meaning_bn": "শাসক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সুলতান",
+      "Sultan",
+      "sultan",
+      "শাসক"
+    ]
+  },
+  {
+    "slug": "syed",
+    "name_bn": "সৈয়দ",
+    "name_en": "Syed",
+    "gender": "boy",
+    "meaning_bn": "নেতা, সরদার",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সৈয়দ",
+      "Syed",
+      "syed",
+      "নেতা",
+      "সরদার"
+    ]
+  },
+  {
+    "slug": "taher",
+    "name_bn": "তাহের",
+    "name_en": "Taher",
+    "gender": "boy",
+    "meaning_bn": "পবিত্র",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তাহের",
+      "Taher",
+      "taher",
+      "পবিত্র"
+    ]
+  },
+  {
+    "slug": "tahmid",
+    "name_bn": "তাহমিদ",
+    "name_en": "Tahmid",
+    "gender": "boy",
+    "meaning_bn": "প্রশংসা করা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তাহমিদ",
+      "Tahmid",
+      "tahmid",
+      "প্রশংসা",
+      "করা"
+    ]
+  },
+  {
+    "slug": "tajul-islam",
+    "name_bn": "তাজুল ইসলাম",
+    "name_en": "Tajul Islam",
+    "gender": "boy",
+    "meaning_bn": "ইসলামের মুকুট",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তাজুল ইসলাম",
+      "Tajul Islam",
+      "tajul islam",
+      "ইসলামের",
+      "মুকুট"
+    ]
+  },
+  {
+    "slug": "tamim",
+    "name_bn": "তামিম",
+    "name_en": "Tamim",
+    "gender": "boy",
+    "meaning_bn": "পূর্ণ, সম্পূর্ণ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তামিম",
+      "Tamim",
+      "tamim",
+      "পূর্ণ",
+      "সম্পূর্ণ"
+    ]
+  },
+  {
+    "slug": "tanvir",
+    "name_bn": "তানভির",
+    "name_en": "Tanvir",
+    "gender": "boy",
+    "meaning_bn": "আলোকিত করা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তানভির",
+      "Tanvir",
+      "tanvir",
+      "আলোকিত",
+      "করা"
+    ]
+  },
+  {
+    "slug": "tauhid",
+    "name_bn": "তৌহিদ",
+    "name_en": "Tauhid",
+    "gender": "boy",
+    "meaning_bn": "একত্ববাদ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তৌহিদ",
+      "Tauhid",
+      "tauhid",
+      "একত্ববাদ"
+    ]
+  },
+  {
+    "slug": "tawfiq",
+    "name_bn": "তৌফিক",
+    "name_en": "Tawfiq",
+    "gender": "boy",
+    "meaning_bn": "সফলতা, আল্লাহর অনুগ্রহ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "তৌফিক",
+      "Tawfiq",
+      "tawfiq",
+      "সফলতা",
+      "আল্লাহর",
+      "অনুগ্রহ"
+    ]
+  },
+  {
+    "slug": "wahid",
+    "name_bn": "ওয়াহিদ",
+    "name_en": "Wahid",
+    "gender": "boy",
+    "meaning_bn": "এক, অদ্বিতীয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ওয়াহিদ",
+      "Wahid",
+      "wahid",
+      "অদ্বিতীয়"
+    ]
+  },
+  {
+    "slug": "waliullah",
+    "name_bn": "ওয়ালিউল্লাহ",
+    "name_en": "Waliullah",
+    "gender": "boy",
+    "meaning_bn": "আল্লাহর বন্ধু",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ওয়ালিউল্লাহ",
+      "Waliullah",
+      "waliullah",
+      "আল্লাহর",
+      "বন্ধু"
+    ]
+  },
+  {
+    "slug": "wasim",
+    "name_bn": "ওয়াসিম",
+    "name_en": "Wasim",
+    "gender": "boy",
+    "meaning_bn": "সুদর্শন",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ওয়াসিম",
+      "Wasim",
+      "wasim",
+      "সুদর্শন"
+    ]
+  },
+  {
+    "slug": "yasin",
+    "name_bn": "ইয়াসিন",
+    "name_en": "Yasin",
+    "gender": "boy",
+    "meaning_bn": "কুরআনের সূরার নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ইয়াসিন",
+      "Yasin",
+      "yasin",
+      "কুরআনের",
+      "সূরার",
+      "নাম",
+      "Yeasin",
+      "ইয়াছিন"
+    ]
+  },
+  {
+    "slug": "abid",
+    "name_bn": "আবিদ",
+    "name_en": "Abid",
+    "gender": "boy",
+    "meaning_bn": "উপাসক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আবিদ",
+      "Abid",
+      "abid",
+      "উপাসক"
+    ]
+  },
+  {
+    "slug": "adnan",
+    "name_bn": "আদনান",
+    "name_en": "Adnan",
+    "gender": "boy",
+    "meaning_bn": "বসবাসকারী; প্রচলিত আরব নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আদনান",
+      "Adnan",
+      "adnan",
+      "বসবাসকারী",
+      "প্রচলিত",
+      "আরব",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "afzal",
+    "name_bn": "আফজাল",
+    "name_en": "Afzal",
+    "gender": "boy",
+    "meaning_bn": "শ্রেষ্ঠ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আফজাল",
+      "Afzal",
+      "afzal",
+      "শ্রেষ্ঠ"
+    ]
+  },
+  {
+    "slug": "ahsan",
+    "name_bn": "আহসান",
+    "name_en": "Ahsan",
+    "gender": "boy",
+    "meaning_bn": "উত্তম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আহসান",
+      "Ahsan",
+      "ahsan",
+      "উত্তম"
+    ]
+  },
+  {
+    "slug": "akash",
+    "name_bn": "আকাশ",
+    "name_en": "Akash",
+    "gender": "boy",
+    "meaning_bn": "আকাশ",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "আকাশ",
+      "Akash",
+      "akash"
+    ]
+  },
+  {
+    "slug": "akbar",
+    "name_bn": "আকবর",
+    "name_en": "Akbar",
+    "gender": "boy",
+    "meaning_bn": "মহান",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আকবর",
+      "Akbar",
+      "akbar",
+      "মহান"
+    ]
+  },
+  {
+    "slug": "akhtar",
+    "name_bn": "আখতার",
+    "name_en": "Akhtar",
+    "gender": "boy",
+    "meaning_bn": "তারা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আখতার",
+      "Akhtar",
+      "akhtar",
+      "তারা"
+    ]
+  },
+  {
+    "slug": "akram",
+    "name_bn": "আকরাম",
+    "name_en": "Akram",
+    "gender": "boy",
+    "meaning_bn": "সবচেয়ে উদার",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আকরাম",
+      "Akram",
+      "akram",
+      "সবচেয়ে",
+      "উদার"
+    ]
+  },
+  {
+    "slug": "alamin",
+    "name_bn": "আল-আমিন",
+    "name_en": "Al-Amin",
+    "gender": "boy",
+    "meaning_bn": "বিশ্বস্ত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আল-আমিন",
+      "Al-Amin",
+      "alamin",
+      "বিশ্বস্ত"
+    ]
+  },
+  {
+    "slug": "aminul-islam",
+    "name_bn": "আমিনুল ইসলাম",
+    "name_en": "Aminul Islam",
+    "gender": "boy",
+    "meaning_bn": "ইসলামের বিশ্বস্ত ব্যক্তি",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আমিনুল ইসলাম",
+      "Aminul Islam",
+      "aminul islam",
+      "ইসলামের",
+      "বিশ্বস্ত",
+      "ব্যক্তি"
+    ]
+  },
+  {
+    "slug": "amir",
+    "name_bn": "আমির",
+    "name_en": "Amir",
+    "gender": "boy",
+    "meaning_bn": "নেতা, শাসক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আমির",
+      "Amir",
+      "amir",
+      "নেতা",
+      "শাসক"
+    ]
+  },
+  {
+    "slug": "amirul-islam",
+    "name_bn": "আমিরুল ইসলাম",
+    "name_en": "Amirul Islam",
+    "gender": "boy",
+    "meaning_bn": "ইসলামের নেতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আমিরুল ইসলাম",
+      "Amirul Islam",
+      "amirul islam",
+      "ইসলামের",
+      "নেতা"
+    ]
+  },
+  {
+    "slug": "fatima",
+    "name_bn": "ফাতিমা",
+    "name_en": "Fatima",
+    "gender": "girl",
+    "meaning_bn": "দুধ ছাড়ানো, বিরত রাখা (প্রচলিত অর্থ)",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ফাতিমা",
+      "Fatima",
+      "fatima",
+      "দুধ",
+      "ছাড়ানো",
+      "বিরত",
+      "রাখা",
+      "প্রচলিত",
+      "Fatema",
+      "ফাতেমা",
+      "Fatimah"
+    ]
+  },
+  {
+    "slug": "khadija",
+    "name_bn": "খাদিজা",
+    "name_en": "Khadija",
+    "gender": "girl",
+    "meaning_bn": "নবীর স্ত্রীর নাম; প্রচলিত অর্থ অকালজাত",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "খাদিজা",
+      "Khadija",
+      "khadija",
+      "নবীর",
+      "স্ত্রীর",
+      "নাম",
+      "প্রচলিত",
+      "অর্থ"
+    ]
+  },
+  {
+    "slug": "ayesha",
+    "name_bn": "আয়িশা",
+    "name_en": "Ayesha",
+    "gender": "girl",
+    "meaning_bn": "জীবিত, জীবন; নবীর স্ত্রীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আয়িশা",
+      "Ayesha",
+      "ayesha",
+      "জীবিত",
+      "জীবন",
+      "নবীর",
+      "স্ত্রীর",
+      "নাম",
+      "Aisha",
+      "আয়েশা"
+    ]
+  },
+  {
+    "slug": "maryam",
+    "name_bn": "মারইয়াম",
+    "name_en": "Maryam",
+    "gender": "girl",
+    "meaning_bn": "উপাসনাকারিণী; কুরআনে উল্লেখিত ঈসা (আ.)-এর মায়ের নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "মারইয়াম",
+      "Maryam",
+      "maryam",
+      "উপাসনাকারিণী",
+      "কুরআনে",
+      "উল্লেখিত",
+      "ঈসা",
+      "মায়ের",
+      "Mariam",
+      "মরিয়ম"
+    ]
+  },
+  {
+    "slug": "asia",
+    "name_bn": "আসিয়া",
+    "name_en": "Asia",
+    "gender": "girl",
+    "meaning_bn": "সান্ত্বনাদায়িনী; ফেরাউনের স্ত্রীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আসিয়া",
+      "Asia",
+      "asia",
+      "সান্ত্বনাদায়িনী",
+      "ফেরাউনের",
+      "স্ত্রীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "amina",
+    "name_bn": "আমিনা",
+    "name_en": "Amina",
+    "gender": "girl",
+    "meaning_bn": "বিশ্বস্ত, নিরাপদ",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আমিনা",
+      "Amina",
+      "amina",
+      "বিশ্বস্ত",
+      "নিরাপদ"
+    ]
+  },
+  {
+    "slug": "hafsa",
+    "name_bn": "হাফসা",
+    "name_en": "Hafsa",
+    "gender": "girl",
+    "meaning_bn": "সিংহী; নবীর স্ত্রীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাফসা",
+      "Hafsa",
+      "hafsa",
+      "সিংহী",
+      "নবীর",
+      "স্ত্রীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "zainab",
+    "name_bn": "জয়নব",
+    "name_en": "Zainab",
+    "gender": "girl",
+    "meaning_bn": "সুগন্ধি ফুল (প্রচলিত অর্থ)",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "জয়নব",
+      "Zainab",
+      "zainab",
+      "সুগন্ধি",
+      "ফুল",
+      "প্রচলিত",
+      "অর্থ",
+      "Zaynab",
+      "জাইনাব"
+    ]
+  },
+  {
+    "slug": "ruqayya",
+    "name_bn": "রুকাইয়া",
+    "name_en": "Ruqayya",
+    "gender": "girl",
+    "meaning_bn": "উন্নতি, ঊর্ধ্বগামিনী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "রুকাইয়া",
+      "Ruqayya",
+      "ruqayya",
+      "উন্নতি",
+      "ঊর্ধ্বগামিনী"
+    ]
+  },
+  {
+    "slug": "sumaiya",
+    "name_bn": "সুমাইয়া",
+    "name_en": "Sumaiya",
+    "gender": "girl",
+    "meaning_bn": "উচ্চ, মহান; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "সুমাইয়া",
+      "Sumaiya",
+      "sumaiya",
+      "উচ্চ",
+      "মহান",
+      "সাহাবীর",
+      "নাম",
+      "Sumayya"
+    ]
+  },
+  {
+    "slug": "asma",
+    "name_bn": "আসমা",
+    "name_en": "Asma",
+    "gender": "girl",
+    "meaning_bn": "নামসমূহ, উচ্চতর",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "আসমা",
+      "Asma",
+      "asma",
+      "নামসমূহ",
+      "উচ্চতর"
+    ]
+  },
+  {
+    "slug": "nusaiba",
+    "name_bn": "নুসাইবা",
+    "name_en": "Nusaiba",
+    "gender": "girl",
+    "meaning_bn": "মহৎ বংশের; সাহাবীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "নুসাইবা",
+      "Nusaiba",
+      "nusaiba",
+      "মহৎ",
+      "বংশের",
+      "সাহাবীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "umme-kulsum",
+    "name_bn": "উম্মে কুলসুম",
+    "name_en": "Umme Kulsum",
+    "gender": "girl",
+    "meaning_bn": "কুলসুমের মা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "উম্মে কুলসুম",
+      "Umme Kulsum",
+      "umme kulsum",
+      "কুলসুমের"
+    ]
+  },
+  {
+    "slug": "safiya",
+    "name_bn": "সাফিয়া",
+    "name_en": "Safiya",
+    "gender": "girl",
+    "meaning_bn": "বিশুদ্ধ, মনোনীত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সাফিয়া",
+      "Safiya",
+      "safiya",
+      "বিশুদ্ধ",
+      "মনোনীত"
+    ]
+  },
+  {
+    "slug": "salma",
+    "name_bn": "সালমা",
+    "name_en": "Salma",
+    "gender": "girl",
+    "meaning_bn": "নিরাপদ, শান্তিপূর্ণ",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "সালমা",
+      "Salma",
+      "salma",
+      "নিরাপদ",
+      "শান্তিপূর্ণ"
+    ]
+  },
+  {
+    "slug": "samia",
+    "name_bn": "সামিয়া",
+    "name_en": "Samia",
+    "gender": "girl",
+    "meaning_bn": "উচ্চ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সামিয়া",
+      "Samia",
+      "samia",
+      "উচ্চ"
+    ]
+  },
+  {
+    "slug": "samira",
+    "name_bn": "সামিরা",
+    "name_en": "Samira",
+    "gender": "girl",
+    "meaning_bn": "সঙ্গিনী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "সামিরা",
+      "Samira",
+      "samira",
+      "সঙ্গিনী"
+    ]
+  },
+  {
+    "slug": "sana",
+    "name_bn": "সানা",
+    "name_en": "Sana",
+    "gender": "girl",
+    "meaning_bn": "প্রশংসা, উজ্জ্বলতা",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "সানা",
+      "Sana",
+      "sana",
+      "প্রশংসা",
+      "উজ্জ্বলতা"
+    ]
+  },
+  {
+    "slug": "sara",
+    "name_bn": "সারা",
+    "name_en": "Sara",
+    "gender": "girl",
+    "meaning_bn": "রাজকুমারী; ইব্রাহিম (আ.)-এর স্ত্রীর নাম",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "সারা",
+      "Sara",
+      "sara",
+      "রাজকুমারী",
+      "ইব্রাহিম",
+      "স্ত্রীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "sharmin",
+    "name_bn": "শারমিন",
+    "name_en": "Sharmin",
+    "gender": "girl",
+    "meaning_bn": "লজ্জাশীলা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "শারমিন",
+      "Sharmin",
+      "sharmin",
+      "লজ্জাশীলা"
+    ]
+  },
+  {
+    "slug": "aaliya",
+    "name_bn": "আলিয়া",
+    "name_en": "Aaliya",
+    "gender": "girl",
+    "meaning_bn": "উচ্চ মর্যাদাবতী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আলিয়া",
+      "Aaliya",
+      "aaliya",
+      "উচ্চ",
+      "মর্যাদাবতী"
+    ]
+  },
+  {
+    "slug": "abida",
+    "name_bn": "আবিদা",
+    "name_en": "Abida",
+    "gender": "girl",
+    "meaning_bn": "উপাসনাকারিণী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আবিদা",
+      "Abida",
+      "abida",
+      "উপাসনাকারিণী"
+    ]
+  },
+  {
+    "slug": "adiba",
+    "name_bn": "আদিবা",
+    "name_en": "Adiba",
+    "gender": "girl",
+    "meaning_bn": "ভদ্র, সাহিত্যিক",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আদিবা",
+      "Adiba",
+      "adiba",
+      "ভদ্র",
+      "সাহিত্যিক"
+    ]
+  },
+  {
+    "slug": "afifa",
+    "name_bn": "আফিফা",
+    "name_en": "Afifa",
+    "gender": "girl",
+    "meaning_bn": "পবিত্রা, সংযমী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আফিফা",
+      "Afifa",
+      "afifa",
+      "পবিত্রা",
+      "সংযমী"
+    ]
+  },
+  {
+    "slug": "afrin",
+    "name_bn": "আফরিন",
+    "name_en": "Afrin",
+    "gender": "girl",
+    "meaning_bn": "প্রশংসা",
+    "origin": "ফারসি",
+    "popular": true,
+    "keywords": [
+      "আফরিন",
+      "Afrin",
+      "afrin",
+      "প্রশংসা"
+    ]
+  },
+  {
+    "slug": "afsana",
+    "name_bn": "আফসানা",
+    "name_en": "Afsana",
+    "gender": "girl",
+    "meaning_bn": "গল্প",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আফসানা",
+      "Afsana",
+      "afsana",
+      "গল্প"
+    ]
+  },
+  {
+    "slug": "akhi",
+    "name_bn": "আঁখি",
+    "name_en": "Akhi",
+    "gender": "girl",
+    "meaning_bn": "চোখ",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "আঁখি",
+      "Akhi",
+      "akhi",
+      "চোখ"
+    ]
+  },
+  {
+    "slug": "aklima",
+    "name_bn": "আকলিমা",
+    "name_en": "Aklima",
+    "gender": "girl",
+    "meaning_bn": "অঞ্চল, দেশ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আকলিমা",
+      "Aklima",
+      "aklima",
+      "অঞ্চল",
+      "দেশ"
+    ]
+  },
+  {
+    "slug": "aleya",
+    "name_bn": "আলেয়া",
+    "name_en": "Aleya",
+    "gender": "girl",
+    "meaning_bn": "আলোর ঝলক",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "আলেয়া",
+      "Aleya",
+      "aleya",
+      "আলোর",
+      "ঝলক"
+    ]
+  },
+  {
+    "slug": "alifa",
+    "name_bn": "আলিফা",
+    "name_en": "Alifa",
+    "gender": "girl",
+    "meaning_bn": "স্নেহশীলা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আলিফা",
+      "Alifa",
+      "alifa",
+      "স্নেহশীলা"
+    ]
+  },
+  {
+    "slug": "alima",
+    "name_bn": "আলিমা",
+    "name_en": "Alima",
+    "gender": "girl",
+    "meaning_bn": "জ্ঞানী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আলিমা",
+      "Alima",
+      "alima",
+      "জ্ঞানী"
+    ]
+  },
+  {
+    "slug": "alina",
+    "name_bn": "আলিনা",
+    "name_en": "Alina",
+    "gender": "girl",
+    "meaning_bn": "মহৎ, উজ্জ্বল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আলিনা",
+      "Alina",
+      "alina",
+      "মহৎ",
+      "উজ্জ্বল"
+    ]
+  },
+  {
+    "slug": "amira",
+    "name_bn": "আমিরা",
+    "name_en": "Amira",
+    "gender": "girl",
+    "meaning_bn": "রাজকুমারী, নেত্রী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আমিরা",
+      "Amira",
+      "amira",
+      "রাজকুমারী",
+      "নেত্রী"
+    ]
+  },
+  {
+    "slug": "anisa",
+    "name_bn": "আনিসা",
+    "name_en": "Anisa",
+    "gender": "girl",
+    "meaning_bn": "বন্ধুসুলভ, সঙ্গিনী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আনিসা",
+      "Anisa",
+      "anisa",
+      "বন্ধুসুলভ",
+      "সঙ্গিনী"
+    ]
+  },
+  {
+    "slug": "anjum",
+    "name_bn": "আঞ্জুম",
+    "name_en": "Anjum",
+    "gender": "girl",
+    "meaning_bn": "তারা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আঞ্জুম",
+      "Anjum",
+      "anjum",
+      "তারা"
+    ]
+  },
+  {
+    "slug": "anjuman",
+    "name_bn": "আঞ্জুমান",
+    "name_en": "Anjuman",
+    "gender": "girl",
+    "meaning_bn": "সমাবেশ",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আঞ্জুমান",
+      "Anjuman",
+      "anjuman",
+      "সমাবেশ"
+    ]
+  },
+  {
+    "slug": "anonna",
+    "name_bn": "অনন্যা",
+    "name_en": "Anonna",
+    "gender": "girl",
+    "meaning_bn": "অনন্যা",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "অনন্যা",
+      "Anonna",
+      "anonna"
+    ]
+  },
+  {
+    "slug": "anwara",
+    "name_bn": "আনোয়ারা",
+    "name_en": "Anwara",
+    "gender": "girl",
+    "meaning_bn": "আলোকিতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আনোয়ারা",
+      "Anwara",
+      "anwara",
+      "আলোকিতা"
+    ]
+  },
+  {
+    "slug": "arifa",
+    "name_bn": "আরিফা",
+    "name_en": "Arifa",
+    "gender": "girl",
+    "meaning_bn": "জ্ঞানী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আরিফা",
+      "Arifa",
+      "arifa",
+      "জ্ঞানী"
+    ]
+  },
+  {
+    "slug": "arju",
+    "name_bn": "আরজু",
+    "name_en": "Arju",
+    "gender": "girl",
+    "meaning_bn": "আকাঙ্ক্ষা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আরজু",
+      "Arju",
+      "arju",
+      "আকাঙ্ক্ষা"
+    ]
+  },
+  {
+    "slug": "asha",
+    "name_bn": "আশা",
+    "name_en": "Asha",
+    "gender": "girl",
+    "meaning_bn": "আশা",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "আশা",
+      "Asha",
+      "asha"
+    ]
+  },
+  {
+    "slug": "asifa",
+    "name_bn": "আসিফা",
+    "name_en": "Asifa",
+    "gender": "girl",
+    "meaning_bn": "ক্ষমাশীলা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আসিফা",
+      "Asifa",
+      "asifa",
+      "ক্ষমাশীলা"
+    ]
+  },
+  {
+    "slug": "asmani",
+    "name_bn": "আসমানি",
+    "name_en": "Asmani",
+    "gender": "girl",
+    "meaning_bn": "আকাশের",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "আসমানি",
+      "Asmani",
+      "asmani",
+      "আকাশের"
+    ]
+  },
+  {
+    "slug": "asmat",
+    "name_bn": "আসমত",
+    "name_en": "Asmat",
+    "gender": "girl",
+    "meaning_bn": "পবিত্রতা, সুরক্ষা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আসমত",
+      "Asmat",
+      "asmat",
+      "পবিত্রতা",
+      "সুরক্ষা"
+    ]
+  },
+  {
+    "slug": "asra",
+    "name_bn": "আসরা",
+    "name_en": "Asra",
+    "gender": "girl",
+    "meaning_bn": "রাতের যাত্রা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আসরা",
+      "Asra",
+      "asra",
+      "রাতের",
+      "যাত্রা"
+    ]
+  },
+  {
+    "slug": "atifa",
+    "name_bn": "আতিফা",
+    "name_en": "Atifa",
+    "gender": "girl",
+    "meaning_bn": "দয়ালু",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আতিফা",
+      "Atifa",
+      "atifa",
+      "দয়ালু"
+    ]
+  },
+  {
+    "slug": "atika",
+    "name_bn": "আতিকা",
+    "name_en": "Atika",
+    "gender": "girl",
+    "meaning_bn": "স্বাধীনা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আতিকা",
+      "Atika",
+      "atika",
+      "স্বাধীনা"
+    ]
+  },
+  {
+    "slug": "atiya",
+    "name_bn": "আতিয়া",
+    "name_en": "Atiya",
+    "gender": "girl",
+    "meaning_bn": "দান, উপহার",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আতিয়া",
+      "Atiya",
+      "atiya",
+      "দান",
+      "উপহার"
+    ]
+  },
+  {
+    "slug": "ayra",
+    "name_bn": "আয়রা",
+    "name_en": "Ayra",
+    "gender": "girl",
+    "meaning_bn": "সম্মানিতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আয়রা",
+      "Ayra",
+      "ayra",
+      "সম্মানিতা"
+    ]
+  },
+  {
+    "slug": "aziza",
+    "name_bn": "আজিজা",
+    "name_en": "Aziza",
+    "gender": "girl",
+    "meaning_bn": "প্রিয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আজিজা",
+      "Aziza",
+      "aziza",
+      "প্রিয়"
+    ]
+  },
+  {
+    "slug": "azra",
+    "name_bn": "আজরা",
+    "name_en": "Azra",
+    "gender": "girl",
+    "meaning_bn": "কুমারী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "আজরা",
+      "Azra",
+      "azra",
+      "কুমারী"
+    ]
+  },
+  {
+    "slug": "badria",
+    "name_bn": "বদরিয়া",
+    "name_en": "Badria",
+    "gender": "girl",
+    "meaning_bn": "পূর্ণিমার চাঁদের মতো",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বদরিয়া",
+      "Badria",
+      "badria",
+      "পূর্ণিমার",
+      "চাঁদের",
+      "মতো"
+    ]
+  },
+  {
+    "slug": "bahar",
+    "name_bn": "বাহার",
+    "name_en": "Bahar",
+    "gender": "girl",
+    "meaning_bn": "বসন্ত",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "বাহার",
+      "Bahar",
+      "bahar",
+      "বসন্ত"
+    ]
+  },
+  {
+    "slug": "bilqis",
+    "name_bn": "বিলকিস",
+    "name_en": "Bilqis",
+    "gender": "girl",
+    "meaning_bn": "সাবার রানীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বিলকিস",
+      "Bilqis",
+      "bilqis",
+      "সাবার",
+      "রানীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "banu",
+    "name_bn": "বানু",
+    "name_en": "Banu",
+    "gender": "girl",
+    "meaning_bn": "ভদ্রমহিলা",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "বানু",
+      "Banu",
+      "banu",
+      "ভদ্রমহিলা"
+    ]
+  },
+  {
+    "slug": "baraka",
+    "name_bn": "বারাকা",
+    "name_en": "Baraka",
+    "gender": "girl",
+    "meaning_bn": "বরকত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বারাকা",
+      "Baraka",
+      "baraka",
+      "বরকত"
+    ]
+  },
+  {
+    "slug": "baria",
+    "name_bn": "বারিয়া",
+    "name_en": "Baria",
+    "gender": "girl",
+    "meaning_bn": "দক্ষা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বারিয়া",
+      "Baria",
+      "baria",
+      "দক্ষা"
+    ]
+  },
+  {
+    "slug": "barisha",
+    "name_bn": "বারিশা",
+    "name_en": "Barisha",
+    "gender": "girl",
+    "meaning_bn": "বৃষ্টি",
+    "origin": "উর্দু",
+    "popular": false,
+    "keywords": [
+      "বারিশা",
+      "Barisha",
+      "barisha",
+      "বৃষ্টি"
+    ]
+  },
+  {
+    "slug": "barsha",
+    "name_bn": "বর্ষা",
+    "name_en": "Barsha",
+    "gender": "girl",
+    "meaning_bn": "বর্ষা",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "বর্ষা",
+      "Barsha",
+      "barsha"
+    ]
+  },
+  {
+    "slug": "basira",
+    "name_bn": "বাসিরা",
+    "name_en": "Basira",
+    "gender": "girl",
+    "meaning_bn": "অন্তর্দৃষ্টিসম্পন্না",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বাসিরা",
+      "Basira",
+      "basira",
+      "অন্তর্দৃষ্টিসম্পন্না"
+    ]
+  },
+  {
+    "slug": "bashira",
+    "name_bn": "বশিরা",
+    "name_en": "Bashira",
+    "gender": "girl",
+    "meaning_bn": "সুসংবাদদায়িনী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বশিরা",
+      "Bashira",
+      "bashira",
+      "সুসংবাদদায়িনী"
+    ]
+  },
+  {
+    "slug": "basima",
+    "name_bn": "বাসিমা",
+    "name_en": "Basima",
+    "gender": "girl",
+    "meaning_bn": "হাস্যোজ্জ্বল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বাসিমা",
+      "Basima",
+      "basima",
+      "হাস্যোজ্জ্বল"
+    ]
+  },
+  {
+    "slug": "batul",
+    "name_bn": "বাতুল",
+    "name_en": "Batul",
+    "gender": "girl",
+    "meaning_bn": "পবিত্রা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "বাতুল",
+      "Batul",
+      "batul",
+      "পবিত্রা"
+    ]
+  },
+  {
+    "slug": "begum",
+    "name_bn": "বেগম",
+    "name_en": "Begum",
+    "gender": "girl",
+    "meaning_bn": "ভদ্রমহিলা",
+    "origin": "উর্দু",
+    "popular": false,
+    "keywords": [
+      "বেগম",
+      "Begum",
+      "begum",
+      "ভদ্রমহিলা"
+    ]
+  },
+  {
+    "slug": "behnaz",
+    "name_bn": "বেহনাজ",
+    "name_en": "Behnaz",
+    "gender": "girl",
+    "meaning_bn": "শ্রেষ্ঠ গর্ব",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "বেহনাজ",
+      "Behnaz",
+      "behnaz",
+      "শ্রেষ্ঠ",
+      "গর্ব"
+    ]
+  },
+  {
+    "slug": "bela",
+    "name_bn": "বেলা",
+    "name_en": "Bela",
+    "gender": "girl",
+    "meaning_bn": "বেলি ফুল",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "বেলা",
+      "Bela",
+      "bela",
+      "বেলি",
+      "ফুল"
+    ]
+  },
+  {
+    "slug": "benazir",
+    "name_bn": "বেনজির",
+    "name_en": "Benazir",
+    "gender": "girl",
+    "meaning_bn": "অতুলনীয়া",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "বেনজির",
+      "Benazir",
+      "benazir",
+      "অতুলনীয়া"
+    ]
+  },
+  {
+    "slug": "bithi",
+    "name_bn": "বিথি",
+    "name_en": "Bithi",
+    "gender": "girl",
+    "meaning_bn": "পথ, সারি",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "বিথি",
+      "Bithi",
+      "bithi",
+      "সারি"
+    ]
+  },
+  {
+    "slug": "brishti",
+    "name_bn": "বৃষ্টি",
+    "name_en": "Brishti",
+    "gender": "girl",
+    "meaning_bn": "বৃষ্টি",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "বৃষ্টি",
+      "Brishti",
+      "brishti"
+    ]
+  },
+  {
+    "slug": "bushra",
+    "name_bn": "বুশরা",
+    "name_en": "Bushra",
+    "gender": "girl",
+    "meaning_bn": "সুসংবাদ",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "বুশরা",
+      "Bushra",
+      "bushra",
+      "সুসংবাদ"
+    ]
+  },
+  {
+    "slug": "champa",
+    "name_bn": "চম্পা",
+    "name_en": "Champa",
+    "gender": "girl",
+    "meaning_bn": "চম্পা ফুল",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "চম্পা",
+      "Champa",
+      "champa",
+      "ফুল"
+    ]
+  },
+  {
+    "slug": "chandni",
+    "name_bn": "চাঁদনী",
+    "name_en": "Chandni",
+    "gender": "girl",
+    "meaning_bn": "চাঁদের আলো",
+    "origin": "উর্দু",
+    "popular": false,
+    "keywords": [
+      "চাঁদনী",
+      "Chandni",
+      "chandni",
+      "চাঁদের",
+      "আলো"
+    ]
+  },
+  {
+    "slug": "chaya",
+    "name_bn": "ছায়া",
+    "name_en": "Chaya",
+    "gender": "girl",
+    "meaning_bn": "ছায়া",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "ছায়া",
+      "Chaya",
+      "chaya"
+    ]
+  },
+  {
+    "slug": "dalia",
+    "name_bn": "ডালিয়া",
+    "name_en": "Dalia",
+    "gender": "girl",
+    "meaning_bn": "ডালিয়া ফুল",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "ডালিয়া",
+      "Dalia",
+      "dalia",
+      "ফুল"
+    ]
+  },
+  {
+    "slug": "dania",
+    "name_bn": "দানিয়া",
+    "name_en": "Dania",
+    "gender": "girl",
+    "meaning_bn": "দানশীলা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "দানিয়া",
+      "Dania",
+      "dania",
+      "দানশীলা"
+    ]
+  },
+  {
+    "slug": "diba",
+    "name_bn": "দিবা",
+    "name_en": "Diba",
+    "gender": "girl",
+    "meaning_bn": "দিনের আলো",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "দিবা",
+      "Diba",
+      "diba",
+      "দিনের",
+      "আলো"
+    ]
+  },
+  {
+    "slug": "dilara",
+    "name_bn": "দিলারা",
+    "name_en": "Dilara",
+    "gender": "girl",
+    "meaning_bn": "হৃদয়হরণী",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "দিলারা",
+      "Dilara",
+      "dilara",
+      "হৃদয়হরণী"
+    ]
+  },
+  {
+    "slug": "dilruba",
+    "name_bn": "দিলরুবা",
+    "name_en": "Dilruba",
+    "gender": "girl",
+    "meaning_bn": "হৃদয়হরণী",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "দিলরুবা",
+      "Dilruba",
+      "dilruba",
+      "হৃদয়হরণী"
+    ]
+  },
+  {
+    "slug": "diya",
+    "name_bn": "দিয়া",
+    "name_en": "Diya",
+    "gender": "girl",
+    "meaning_bn": "আলো, প্রদীপ",
+    "origin": "উর্দু",
+    "popular": false,
+    "keywords": [
+      "দিয়া",
+      "Diya",
+      "diya",
+      "আলো",
+      "প্রদীপ"
+    ]
+  },
+  {
+    "slug": "dolna",
+    "name_bn": "দোলনা",
+    "name_en": "Dolna",
+    "gender": "girl",
+    "meaning_bn": "দোলনা",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "দোলনা",
+      "Dolna",
+      "dolna"
+    ]
+  },
+  {
+    "slug": "isha",
+    "name_bn": "ইশা",
+    "name_en": "Isha",
+    "gender": "girl",
+    "meaning_bn": "রাত; এশার ওয়াক্ত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইশা",
+      "Isha",
+      "isha",
+      "রাত",
+      "এশার",
+      "ওয়াক্ত"
+    ]
+  },
+  {
+    "slug": "farah",
+    "name_bn": "ফারাহ",
+    "name_en": "Farah",
+    "gender": "girl",
+    "meaning_bn": "আনন্দ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফারাহ",
+      "Farah",
+      "farah",
+      "আনন্দ"
+    ]
+  },
+  {
+    "slug": "farhana",
+    "name_bn": "ফারহানা",
+    "name_en": "Farhana",
+    "gender": "girl",
+    "meaning_bn": "আনন্দিতা",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "ফারহানা",
+      "Farhana",
+      "farhana",
+      "আনন্দিতা"
+    ]
+  },
+  {
+    "slug": "farha",
+    "name_bn": "ফারহা",
+    "name_en": "Farha",
+    "gender": "girl",
+    "meaning_bn": "আনন্দ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফারহা",
+      "Farha",
+      "farha",
+      "আনন্দ"
+    ]
+  },
+  {
+    "slug": "farida",
+    "name_bn": "ফরিদা",
+    "name_en": "Farida",
+    "gender": "girl",
+    "meaning_bn": "অনন্যা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফরিদা",
+      "Farida",
+      "farida",
+      "অনন্যা"
+    ]
+  },
+  {
+    "slug": "farzana",
+    "name_bn": "ফারজানা",
+    "name_en": "Farzana",
+    "gender": "girl",
+    "meaning_bn": "জ্ঞানী",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "ফারজানা",
+      "Farzana",
+      "farzana",
+      "জ্ঞানী"
+    ]
+  },
+  {
+    "slug": "fauzia",
+    "name_bn": "ফৌজিয়া",
+    "name_en": "Fauzia",
+    "gender": "girl",
+    "meaning_bn": "বিজয়িনী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফৌজিয়া",
+      "Fauzia",
+      "fauzia",
+      "বিজয়িনী"
+    ]
+  },
+  {
+    "slug": "fayza",
+    "name_bn": "ফাইজা",
+    "name_en": "Fayza",
+    "gender": "girl",
+    "meaning_bn": "বিজয়িনী, সফল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফাইজা",
+      "Fayza",
+      "fayza",
+      "বিজয়িনী",
+      "সফল"
+    ]
+  },
+  {
+    "slug": "ferdousi",
+    "name_bn": "ফেরদৌসী",
+    "name_en": "Ferdousi",
+    "gender": "girl",
+    "meaning_bn": "ফেরদৌসের; ফেরদৌস জান্নাতের সর্বোচ্চ স্তর",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফেরদৌসী",
+      "Ferdousi",
+      "ferdousi",
+      "ফেরদৌসের",
+      "ফেরদৌস",
+      "জান্নাতের",
+      "সর্বোচ্চ",
+      "স্তর"
+    ]
+  },
+  {
+    "slug": "feroza",
+    "name_bn": "ফিরোজা",
+    "name_en": "Feroza",
+    "gender": "girl",
+    "meaning_bn": "ফিরোজা পাথর",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "ফিরোজা",
+      "Feroza",
+      "feroza",
+      "পাথর"
+    ]
+  },
+  {
+    "slug": "fida",
+    "name_bn": "ফিদা",
+    "name_en": "Fida",
+    "gender": "girl",
+    "meaning_bn": "উৎসর্গ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ফিদা",
+      "Fida",
+      "fida",
+      "উৎসর্গ"
+    ]
+  },
+  {
+    "slug": "habiba",
+    "name_bn": "হাবিবা",
+    "name_en": "Habiba",
+    "gender": "girl",
+    "meaning_bn": "প্রিয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাবিবা",
+      "Habiba",
+      "habiba",
+      "প্রিয়"
+    ]
+  },
+  {
+    "slug": "hafiza",
+    "name_bn": "হাফিজা",
+    "name_en": "Hafiza",
+    "gender": "girl",
+    "meaning_bn": "রক্ষাকারিণী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাফিজা",
+      "Hafiza",
+      "hafiza",
+      "রক্ষাকারিণী"
+    ]
+  },
+  {
+    "slug": "halima",
+    "name_bn": "হালিমা",
+    "name_en": "Halima",
+    "gender": "girl",
+    "meaning_bn": "সহনশীলা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হালিমা",
+      "Halima",
+      "halima",
+      "সহনশীলা"
+    ]
+  },
+  {
+    "slug": "hamida",
+    "name_bn": "হামিদা",
+    "name_en": "Hamida",
+    "gender": "girl",
+    "meaning_bn": "প্রশংসিতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হামিদা",
+      "Hamida",
+      "hamida",
+      "প্রশংসিতা"
+    ]
+  },
+  {
+    "slug": "hanifa",
+    "name_bn": "হানিফা",
+    "name_en": "Hanifa",
+    "gender": "girl",
+    "meaning_bn": "একনিষ্ঠা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হানিফা",
+      "Hanifa",
+      "hanifa",
+      "একনিষ্ঠা"
+    ]
+  },
+  {
+    "slug": "hasina",
+    "name_bn": "হাসিনা",
+    "name_en": "Hasina",
+    "gender": "girl",
+    "meaning_bn": "সুন্দরী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাসিনা",
+      "Hasina",
+      "hasina",
+      "সুন্দরী"
+    ]
+  },
+  {
+    "slug": "hasna",
+    "name_bn": "হাসনা",
+    "name_en": "Hasna",
+    "gender": "girl",
+    "meaning_bn": "সুন্দরী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাসনা",
+      "Hasna",
+      "hasna",
+      "সুন্দরী"
+    ]
+  },
+  {
+    "slug": "hazera",
+    "name_bn": "হাজেরা",
+    "name_en": "Hazera",
+    "gender": "girl",
+    "meaning_bn": "ইসমাইল (আ.)-এর মায়ের নাম (হাজেরা)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হাজেরা",
+      "Hazera",
+      "hazera",
+      "ইসমাইল",
+      "মায়ের",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "hena",
+    "name_bn": "হেনা",
+    "name_en": "Hena",
+    "gender": "girl",
+    "meaning_bn": "মেহেদী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হেনা",
+      "Hena",
+      "hena",
+      "মেহেদী"
+    ]
+  },
+  {
+    "slug": "hira",
+    "name_bn": "হীরা",
+    "name_en": "Hira",
+    "gender": "girl",
+    "meaning_bn": "হীরা",
+    "origin": "উর্দু",
+    "popular": false,
+    "keywords": [
+      "হীরা",
+      "Hira",
+      "hira"
+    ]
+  },
+  {
+    "slug": "hosne-ara",
+    "name_bn": "হোসনে আরা",
+    "name_en": "Hosne Ara",
+    "gender": "girl",
+    "meaning_bn": "সৌন্দর্যের অলংকার",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "হোসনে আরা",
+      "Hosne Ara",
+      "hosne ara",
+      "সৌন্দর্যের",
+      "অলংকার"
+    ]
+  },
+  {
+    "slug": "humaira",
+    "name_bn": "হুমায়রা",
+    "name_en": "Humaira",
+    "gender": "girl",
+    "meaning_bn": "লালচে; আয়িশা (রা.)-এর উপাধি",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "হুমায়রা",
+      "Humaira",
+      "humaira",
+      "লালচে",
+      "আয়িশা",
+      "রা.",
+      "উপাধি"
+    ]
+  },
+  {
+    "slug": "husna",
+    "name_bn": "হুসনা",
+    "name_en": "Husna",
+    "gender": "girl",
+    "meaning_bn": "সুন্দরী, উত্তমা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "হুসনা",
+      "Husna",
+      "husna",
+      "সুন্দরী",
+      "উত্তমা"
+    ]
+  },
+  {
+    "slug": "iffat",
+    "name_bn": "ইফফাত",
+    "name_en": "Iffat",
+    "gender": "girl",
+    "meaning_bn": "পবিত্রতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইফফাত",
+      "Iffat",
+      "iffat",
+      "পবিত্রতা"
+    ]
+  },
+  {
+    "slug": "ihsana",
+    "name_bn": "ইহসানা",
+    "name_en": "Ihsana",
+    "gender": "girl",
+    "meaning_bn": "অনুগ্রহ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইহসানা",
+      "Ihsana",
+      "ihsana",
+      "অনুগ্রহ"
+    ]
+  },
+  {
+    "slug": "ikra",
+    "name_bn": "ইকরা",
+    "name_en": "Ikra",
+    "gender": "girl",
+    "meaning_bn": "পড়ো",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইকরা",
+      "Ikra",
+      "ikra",
+      "পড়ো"
+    ]
+  },
+  {
+    "slug": "ilma",
+    "name_bn": "ইলমা",
+    "name_en": "Ilma",
+    "gender": "girl",
+    "meaning_bn": "জ্ঞান",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইলমা",
+      "Ilma",
+      "ilma",
+      "জ্ঞান"
+    ]
+  },
+  {
+    "slug": "iman",
+    "name_bn": "ইমান",
+    "name_en": "Iman",
+    "gender": "girl",
+    "meaning_bn": "বিশ্বাস",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইমান",
+      "Iman",
+      "iman",
+      "বিশ্বাস"
+    ]
+  },
+  {
+    "slug": "inaya",
+    "name_bn": "ইনায়া",
+    "name_en": "Inaya",
+    "gender": "girl",
+    "meaning_bn": "যত্ন, অনুগ্রহ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "ইনায়া",
+      "Inaya",
+      "inaya",
+      "যত্ন",
+      "অনুগ্রহ"
+    ]
+  },
+  {
+    "slug": "jahanara",
+    "name_bn": "জাহানারা",
+    "name_en": "Jahanara",
+    "gender": "girl",
+    "meaning_bn": "বিশ্বের অলংকার",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "জাহানারা",
+      "Jahanara",
+      "jahanara",
+      "বিশ্বের",
+      "অলংকার"
+    ]
+  },
+  {
+    "slug": "jamila",
+    "name_bn": "জামিলা",
+    "name_en": "Jamila",
+    "gender": "girl",
+    "meaning_bn": "সুন্দরী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জামিলা",
+      "Jamila",
+      "jamila",
+      "সুন্দরী"
+    ]
+  },
+  {
+    "slug": "jannat",
+    "name_bn": "জান্নাত",
+    "name_en": "Jannat",
+    "gender": "girl",
+    "meaning_bn": "জান্নাত, বাগান",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "জান্নাত",
+      "Jannat",
+      "jannat",
+      "বাগান"
+    ]
+  },
+  {
+    "slug": "jannatul-ferdous",
+    "name_bn": "জান্নাতুল ফেরদৌস",
+    "name_en": "Jannatul Ferdous",
+    "gender": "girl",
+    "meaning_bn": "ফেরদৌস জান্নাত",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "জান্নাতুল ফেরদৌস",
+      "Jannatul Ferdous",
+      "jannatul ferdous",
+      "ফেরদৌস",
+      "জান্নাত"
+    ]
+  },
+  {
+    "slug": "jasmin",
+    "name_bn": "জেসমিন",
+    "name_en": "Jasmin",
+    "gender": "girl",
+    "meaning_bn": "জুঁই ফুল",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "জেসমিন",
+      "Jasmin",
+      "jasmin",
+      "জুঁই",
+      "ফুল"
+    ]
+  },
+  {
+    "slug": "julekha",
+    "name_bn": "জুলেখা",
+    "name_en": "Julekha",
+    "gender": "girl",
+    "meaning_bn": "ইউসুফ (আ.)-এর কাহিনিতে প্রচলিত নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "জুলেখা",
+      "Julekha",
+      "julekha",
+      "ইউসুফ",
+      "কাহিনিতে",
+      "প্রচলিত",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "kaniz-fatima",
+    "name_bn": "কানিজ ফাতিমা",
+    "name_en": "Kaniz Fatima",
+    "gender": "girl",
+    "meaning_bn": "ফাতিমার সেবিকা (যৌগিক নাম)",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "কানিজ ফাতিমা",
+      "Kaniz Fatima",
+      "kaniz fatima",
+      "ফাতিমার",
+      "সেবিকা",
+      "যৌগিক",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "karima",
+    "name_bn": "করিমা",
+    "name_en": "Karima",
+    "gender": "girl",
+    "meaning_bn": "উদার (নারী রূপ)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "করিমা",
+      "Karima",
+      "karima",
+      "উদার",
+      "নারী",
+      "রূপ"
+    ]
+  },
+  {
+    "slug": "kashfia",
+    "name_bn": "কাশফিয়া",
+    "name_en": "Kashfia",
+    "gender": "girl",
+    "meaning_bn": "প্রকাশকারিণী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "কাশফিয়া",
+      "Kashfia",
+      "kashfia",
+      "প্রকাশকারিণী"
+    ]
+  },
+  {
+    "slug": "khaleda",
+    "name_bn": "খালেদা",
+    "name_en": "Khaleda",
+    "gender": "girl",
+    "meaning_bn": "চিরস্থায়ী (নারী রূপ)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "খালেদা",
+      "Khaleda",
+      "khaleda",
+      "চিরস্থায়ী",
+      "নারী",
+      "রূপ"
+    ]
+  },
+  {
+    "slug": "khatun",
+    "name_bn": "খাতুন",
+    "name_en": "Khatun",
+    "gender": "girl",
+    "meaning_bn": "ভদ্রমহিলা",
+    "origin": "তুর্কি",
+    "popular": false,
+    "keywords": [
+      "খাতুন",
+      "Khatun",
+      "khatun",
+      "ভদ্রমহিলা"
+    ]
+  },
+  {
+    "slug": "kohinoor",
+    "name_bn": "কোহিনূর",
+    "name_en": "Kohinoor",
+    "gender": "girl",
+    "meaning_bn": "আলোর পাহাড়; বিখ্যাত হীরার নাম",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "কোহিনূর",
+      "Kohinoor",
+      "kohinoor",
+      "আলোর",
+      "পাহাড়",
+      "বিখ্যাত",
+      "হীরার",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "kulsum",
+    "name_bn": "কুলসুম",
+    "name_en": "Kulsum",
+    "gender": "girl",
+    "meaning_bn": "গোলগাল মুখের অধিকারিণী (প্রচলিত অর্থ)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "কুলসুম",
+      "Kulsum",
+      "kulsum",
+      "গোলগাল",
+      "মুখের",
+      "অধিকারিণী",
+      "প্রচলিত",
+      "অর্থ"
+    ]
+  },
+  {
+    "slug": "labiba",
+    "name_bn": "লাবিবা",
+    "name_en": "Labiba",
+    "gender": "girl",
+    "meaning_bn": "বুদ্ধিমতী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লাবিবা",
+      "Labiba",
+      "labiba",
+      "বুদ্ধিমতী"
+    ]
+  },
+  {
+    "slug": "laboni",
+    "name_bn": "লাবণী",
+    "name_en": "Laboni",
+    "gender": "girl",
+    "meaning_bn": "লাবণ্য, সৌন্দর্য",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "লাবণী",
+      "Laboni",
+      "laboni",
+      "লাবণ্য",
+      "সৌন্দর্য"
+    ]
+  },
+  {
+    "slug": "laila",
+    "name_bn": "লায়লা",
+    "name_en": "Laila",
+    "gender": "girl",
+    "meaning_bn": "রাত",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লায়লা",
+      "Laila",
+      "laila",
+      "রাত",
+      "Layla"
+    ]
+  },
+  {
+    "slug": "lamia",
+    "name_bn": "লামিয়া",
+    "name_en": "Lamia",
+    "gender": "girl",
+    "meaning_bn": "উজ্জ্বল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লামিয়া",
+      "Lamia",
+      "lamia",
+      "উজ্জ্বল"
+    ]
+  },
+  {
+    "slug": "lamisa",
+    "name_bn": "লামিসা",
+    "name_en": "Lamisa",
+    "gender": "girl",
+    "meaning_bn": "কোমল স্পর্শ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লামিসা",
+      "Lamisa",
+      "lamisa",
+      "কোমল",
+      "স্পর্শ"
+    ]
+  },
+  {
+    "slug": "lina",
+    "name_bn": "লিনা",
+    "name_en": "Lina",
+    "gender": "girl",
+    "meaning_bn": "কোমল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লিনা",
+      "Lina",
+      "lina",
+      "কোমল"
+    ]
+  },
+  {
+    "slug": "lutfia",
+    "name_bn": "লুৎফিয়া",
+    "name_en": "Lutfia",
+    "gender": "girl",
+    "meaning_bn": "দয়ালু, অনুগ্রহময়ী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লুৎফিয়া",
+      "Lutfia",
+      "lutfia",
+      "দয়ালু",
+      "অনুগ্রহময়ী"
+    ]
+  },
+  {
+    "slug": "lipi",
+    "name_bn": "লিপি",
+    "name_en": "Lipi",
+    "gender": "girl",
+    "meaning_bn": "লেখা, হরফ",
+    "origin": "বাংলা",
+    "popular": false,
+    "keywords": [
+      "লিপি",
+      "Lipi",
+      "lipi",
+      "লেখা",
+      "হরফ"
+    ]
+  },
+  {
+    "slug": "lubaba",
+    "name_bn": "লুবাবা",
+    "name_en": "Lubaba",
+    "gender": "girl",
+    "meaning_bn": "সারাংশ, শ্রেষ্ঠ অংশ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লুবাবা",
+      "Lubaba",
+      "lubaba",
+      "সারাংশ",
+      "শ্রেষ্ঠ",
+      "অংশ"
+    ]
+  },
+  {
+    "slug": "lubna",
+    "name_bn": "লুবনা",
+    "name_en": "Lubna",
+    "gender": "girl",
+    "meaning_bn": "সুগন্ধি গাছ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লুবনা",
+      "Lubna",
+      "lubna",
+      "সুগন্ধি",
+      "গাছ"
+    ]
+  },
+  {
+    "slug": "lutfun",
+    "name_bn": "লুৎফুন",
+    "name_en": "Lutfun",
+    "gender": "girl",
+    "meaning_bn": "অনুগ্রহ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লুৎফুন",
+      "Lutfun",
+      "lutfun",
+      "অনুগ্রহ"
+    ]
+  },
+  {
+    "slug": "lutfunnahar",
+    "name_bn": "লুৎফুন্নাহার",
+    "name_en": "Lutfunnahar",
+    "gender": "girl",
+    "meaning_bn": "দিনের অনুগ্রহ (যৌগিক নাম)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "লুৎফুন্নাহার",
+      "Lutfunnahar",
+      "lutfunnahar",
+      "দিনের",
+      "অনুগ্রহ",
+      "যৌগিক",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "madina",
+    "name_bn": "মদিনা",
+    "name_en": "Madina",
+    "gender": "girl",
+    "meaning_bn": "শহর; মদিনা নগরীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মদিনা",
+      "Madina",
+      "madina",
+      "শহর",
+      "নগরীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "mahbuba",
+    "name_bn": "মাহবুবা",
+    "name_en": "Mahbuba",
+    "gender": "girl",
+    "meaning_bn": "প্রিয়",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাহবুবা",
+      "Mahbuba",
+      "mahbuba",
+      "প্রিয়"
+    ]
+  },
+  {
+    "slug": "mahfuza",
+    "name_bn": "মাহফুজা",
+    "name_en": "Mahfuza",
+    "gender": "girl",
+    "meaning_bn": "সংরক্ষিতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাহফুজা",
+      "Mahfuza",
+      "mahfuza",
+      "সংরক্ষিতা"
+    ]
+  },
+  {
+    "slug": "mahinur",
+    "name_bn": "মাহিনূর",
+    "name_en": "Mahinur",
+    "gender": "girl",
+    "meaning_bn": "চাঁদের আলো (যৌগিক নাম)",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "মাহিনূর",
+      "Mahinur",
+      "mahinur",
+      "চাঁদের",
+      "আলো",
+      "যৌগিক",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "mahiya",
+    "name_bn": "মাহিয়া",
+    "name_en": "Mahiya",
+    "gender": "girl",
+    "meaning_bn": "জীবনদায়িনী (প্রচলিত অর্থ)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাহিয়া",
+      "Mahiya",
+      "mahiya",
+      "জীবনদায়িনী",
+      "প্রচলিত",
+      "অর্থ"
+    ]
+  },
+  {
+    "slug": "mahmuda",
+    "name_bn": "মাহমুদা",
+    "name_en": "Mahmuda",
+    "gender": "girl",
+    "meaning_bn": "প্রশংসিতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাহমুদা",
+      "Mahmuda",
+      "mahmuda",
+      "প্রশংসিতা"
+    ]
+  },
+  {
+    "slug": "maimuna",
+    "name_bn": "মায়মুনা",
+    "name_en": "Maimuna",
+    "gender": "girl",
+    "meaning_bn": "বরকতময়ী; নবীর স্ত্রীর নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মায়মুনা",
+      "Maimuna",
+      "maimuna",
+      "বরকতময়ী",
+      "নবীর",
+      "স্ত্রীর",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "maisha",
+    "name_bn": "মাইশা",
+    "name_en": "Maisha",
+    "gender": "girl",
+    "meaning_bn": "জীবনযাপনকারিণী (প্রচলিত অর্থ)",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "মাইশা",
+      "Maisha",
+      "maisha",
+      "জীবনযাপনকারিণী",
+      "প্রচলিত",
+      "অর্থ"
+    ]
+  },
+  {
+    "slug": "majeda",
+    "name_bn": "মাজেদা",
+    "name_en": "Majeda",
+    "gender": "girl",
+    "meaning_bn": "মহিমান্বিতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাজেদা",
+      "Majeda",
+      "majeda",
+      "মহিমান্বিতা"
+    ]
+  },
+  {
+    "slug": "makbula",
+    "name_bn": "মকবুলা",
+    "name_en": "Makbula",
+    "gender": "girl",
+    "meaning_bn": "গৃহীতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মকবুলা",
+      "Makbula",
+      "makbula",
+      "গৃহীতা"
+    ]
+  },
+  {
+    "slug": "maleka",
+    "name_bn": "মালেকা",
+    "name_en": "Maleka",
+    "gender": "girl",
+    "meaning_bn": "অধিপতি (নারী রূপ), রানী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মালেকা",
+      "Maleka",
+      "maleka",
+      "অধিপতি",
+      "নারী",
+      "রূপ",
+      "রানী"
+    ]
+  },
+  {
+    "slug": "malika",
+    "name_bn": "মালিকা",
+    "name_en": "Malika",
+    "gender": "girl",
+    "meaning_bn": "রানী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মালিকা",
+      "Malika",
+      "malika",
+      "রানী"
+    ]
+  },
+  {
+    "slug": "mamtaz",
+    "name_bn": "মমতাজ",
+    "name_en": "Mumtaz",
+    "gender": "girl",
+    "meaning_bn": "শ্রেষ্ঠা, মনোনীতা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মমতাজ",
+      "Mumtaz",
+      "mamtaz",
+      "শ্রেষ্ঠা",
+      "মনোনীতা"
+    ]
+  },
+  {
+    "slug": "manha",
+    "name_bn": "মানহা",
+    "name_en": "Manha",
+    "gender": "girl",
+    "meaning_bn": "দান, উপহার",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মানহা",
+      "Manha",
+      "manha",
+      "দান",
+      "উপহার"
+    ]
+  },
+  {
+    "slug": "mansura",
+    "name_bn": "মনসুরা",
+    "name_en": "Mansura",
+    "gender": "girl",
+    "meaning_bn": "বিজয়িনী, সাহায্যপ্রাপ্তা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মনসুরা",
+      "Mansura",
+      "mansura",
+      "বিজয়িনী",
+      "সাহায্যপ্রাপ্তা"
+    ]
+  },
+  {
+    "slug": "marifa",
+    "name_bn": "মারিফা",
+    "name_en": "Marifa",
+    "gender": "girl",
+    "meaning_bn": "জ্ঞান, পরিচিতি",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মারিফা",
+      "Marifa",
+      "marifa",
+      "জ্ঞান",
+      "পরিচিতি"
+    ]
+  },
+  {
+    "slug": "marwa",
+    "name_bn": "মারওয়া",
+    "name_en": "Marwa",
+    "gender": "girl",
+    "meaning_bn": "মক্কার পাহাড়ের নাম",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মারওয়া",
+      "Marwa",
+      "marwa",
+      "মক্কার",
+      "পাহাড়ের",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "mariya",
+    "name_bn": "মারিয়া",
+    "name_en": "Mariya",
+    "gender": "girl",
+    "meaning_bn": "মারইয়াম নামের প্রচলিত রূপ",
+    "origin": "আরবি",
+    "popular": true,
+    "keywords": [
+      "মারিয়া",
+      "Mariya",
+      "mariya",
+      "মারইয়াম",
+      "নামের",
+      "প্রচলিত",
+      "রূপ"
+    ]
+  },
+  {
+    "slug": "marjia",
+    "name_bn": "মারজিয়া",
+    "name_en": "Marjia",
+    "gender": "girl",
+    "meaning_bn": "সন্তুষ্টা",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মারজিয়া",
+      "Marjia",
+      "marjia",
+      "সন্তুষ্টা"
+    ]
+  },
+  {
+    "slug": "marufah",
+    "name_bn": "মারুফা",
+    "name_en": "Marufah",
+    "gender": "girl",
+    "meaning_bn": "পরিচিতা, সৎকাজ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মারুফা",
+      "Marufah",
+      "marufah",
+      "পরিচিতা",
+      "সৎকাজ"
+    ]
+  },
+  {
+    "slug": "masuda",
+    "name_bn": "মাসুদা",
+    "name_en": "Masuda",
+    "gender": "girl",
+    "meaning_bn": "সৌভাগ্যবতী",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাসুদা",
+      "Masuda",
+      "masuda",
+      "সৌভাগ্যবতী"
+    ]
+  },
+  {
+    "slug": "masuma",
+    "name_bn": "মাসুমা",
+    "name_en": "Masuma",
+    "gender": "girl",
+    "meaning_bn": "নিষ্পাপ",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাসুমা",
+      "Masuma",
+      "masuma",
+      "নিষ্পাপ"
+    ]
+  },
+  {
+    "slug": "mawa",
+    "name_bn": "মাওয়া",
+    "name_en": "Mawa",
+    "gender": "girl",
+    "meaning_bn": "আশ্রয়স্থল",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মাওয়া",
+      "Mawa",
+      "mawa",
+      "আশ্রয়স্থল"
+    ]
+  },
+  {
+    "slug": "mayeda",
+    "name_bn": "মায়েদা",
+    "name_en": "Mayeda",
+    "gender": "girl",
+    "meaning_bn": "খাবারের টেবিল; কুরআনের সূরার নাম (মায়িদা)",
+    "origin": "আরবি",
+    "popular": false,
+    "keywords": [
+      "মায়েদা",
+      "Mayeda",
+      "mayeda",
+      "খাবারের",
+      "টেবিল",
+      "কুরআনের",
+      "সূরার",
+      "নাম"
+    ]
+  },
+  {
+    "slug": "mehnaz",
+    "name_bn": "মেহনাজ",
+    "name_en": "Mehnaz",
+    "gender": "girl",
+    "meaning_bn": "চাঁদের গর্ব",
+    "origin": "ফারসি",
+    "popular": false,
+    "keywords": [
+      "মেহনাজ",
+      "Mehnaz",
+      "mehnaz",
+      "চাঁদের",
+      "গর্ব"
+    ]
+  }
+]
